@@ -495,3 +495,7 @@ Active task: Paper A readiness review across P40–P45 (WORK_QUEUE Q6). Create P
 - Paper A evidence gathering is closed. The active stage is submission-quality refinement (WORK_QUEUE Q11): journal format, figures and tables, wording compression, reproducibility references, final source audit, final PDF review.
 - No new evidence cases and no P46. P40–P45 evidence, decisions and qualification are frozen for this stage.
 
+
+## E1 lateral buckling (added 28 September 2026)
+
+Paper A is submitted and frozen. Engineering work continues in `engineering/E1/` (D-011, WORK_QUEUE Q12): phase 1 (G1 effective axial force, G2 Hobbs 1984 constants and screening) is done, CONDITIONAL / NOT_GRANTED, with E1-D001 and E1-D002 OPEN. E1 is not registered in `engiproof/registry.json`; its test `tests/test_e1_lateral_buckling.py` reruns the runner in a sandbox. Next: G4 independent beam-on-friction model; G0/G3 need the owner's FE script folder.

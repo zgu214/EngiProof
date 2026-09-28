@@ -1,0 +1,607 @@
+{
+  "case_id": "E1",
+  "effect_of_E1_D001": {
+    "governing_mode_changes": [
+      "LB/LB",
+      "BE/BE",
+      "BE/UB"
+    ],
+    "max_abs_change_of_P0_min_percent": 0.08984613512129966,
+    "note": "Published equations evaluated with the independently derived constants instead of the printed ones.",
+    "screening_result_changes": []
+  },
+  "evidence_class": "PUBLISHED method applied to a synthetic case",
+  "interpretation": "available_over_P0_min >= 1 means that, in the Hobbs idealisation, a buckle can be sustained once triggered; it does not say that a buckle will form (that needs an imperfection or trigger) and it is not a design check.",
+  "limitations": [
+    "Hobbs assumes a long, straight pipe with rigid-plastic friction; for a pipe that cannot reach full restraint the slip zones are shorter than the method assumes, so the curve is indicative only.",
+    "Friction values are synthetic bounds, not DNV-RP-F114 values.",
+    "No lay imperfection, route curvature, sleeper or trigger is modelled."
+  ],
+  "load_step": "OPERATION",
+  "method": "Hobbs (1984) published constants (hobbs_published.py); minimum of P0(L) located numerically",
+  "qualification": "NOT_GRANTED",
+  "range": {
+    "highest_ratio": {
+      "available_over_P0_min": 2.5165333184921588,
+      "axial": "UB",
+      "governing_mode": "4",
+      "lateral": "LB"
+    },
+    "lowest_ratio": {
+      "available_over_P0_min": 0.8425739201761309,
+      "axial": "LB",
+      "governing_mode": "3",
+      "lateral": "UB"
+    }
+  },
+  "rows": [
+    {
+      "P0_min_governing_N": 803962.8424198953,
+      "available_compression_N": 879420.6468166433,
+      "available_over_P0_min": 1.0938573282437072,
+      "axial": "LB",
+      "governing_mode": "3",
+      "lateral": "LB",
+      "modes": {
+        "1": {
+          "L_at_min_m": 68.89359756673872,
+          "P0_min_N": 838019.2511283883,
+          "P0_min_with_derived_constants_N": 837965.3798995209,
+          "P_in_buckle_N": 539539.665777435,
+          "amplitude_at_min_m": 1.1935286877409732,
+          "derived_minus_published_percent": -0.00642839991979969,
+          "moment_at_min_Nm": 229836.0428783579
+        },
+        "2": {
+          "L_at_min_m": 48.732919477154184,
+          "P0_min_N": 814701.4511364554,
+          "P0_min_with_derived_constants_N": 814704.0474246877,
+          "P_in_buckle_N": 527108.0796152297,
+          "amplitude_at_min_m": 0.6867729907138977,
+          "derived_minus_published_percent": 0.00031867971127675726,
+          "moment_at_min_Nm": 180343.2398181563
+        },
+        "3": {
+          "L_at_min_m": 45.4898010468992,
+          "P0_min_N": 803962.8424198953,
+          "P0_min_with_derived_constants_N": 804224.2610049975,
+          "P_in_buckle_N": 521916.90597698913,
+          "amplitude_at_min_m": 0.9726960751724854,
+          "derived_minus_published_percent": 0.03251625215853646,
+          "moment_at_min_Nm": 207111.0825567505
+        },
+        "4": {
+          "L_at_min_m": 41.323271037555315,
+          "P0_min_N": 804799.0663225587,
+          "P0_min_with_derived_constants_N": 804103.7256712465,
+          "P_in_buckle_N": 523654.1150989831,
+          "amplitude_at_min_m": 0.6719961197281328,
+          "derived_minus_published_percent": -0.08639928653116206,
+          "moment_at_min_Nm": 176748.8704881334
+        },
+        "inf": {
+          "L_at_min_m": 38.13621930039551,
+          "P0_min_N": 1147646.1401597965,
+          "P0_min_with_derived_constants_N": 1147646.0338320748,
+          "P_in_buckle_N": 860734.5978077679,
+          "amplitude_at_min_m": 0.20715865035736789,
+          "derived_minus_published_percent": -9.264852457173633e-06,
+          "moment_at_min_Nm": 51424.08472615705
+        }
+      },
+      "mu_axial": 0.3,
+      "mu_lateral": 0.5,
+      "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
+      "with_derived_constants": {
+        "P0_min_governing_N": 804103.7256712465,
+        "available_over_P0_min": 1.0936656786194145,
+        "governing_mode": "4"
+      }
+    },
+    {
+      "P0_min_governing_N": 912926.4929780597,
+      "available_compression_N": 879420.6468166433,
+      "available_over_P0_min": 0.9632984184168905,
+      "axial": "LB",
+      "governing_mode": "3",
+      "lateral": "BE",
+      "modes": {
+        "1": {
+          "L_at_min_m": 64.77735005433848,
+          "P0_min_N": 949707.9168562791,
+          "P0_min_with_derived_constants_N": 949647.1509346036,
+          "P_in_buckle_N": 610287.8880054394,
+          "amplitude_at_min_m": 1.3059848930446663,
+          "derived_minus_published_percent": -0.006398380027896462,
+          "moment_at_min_Nm": 284468.90373142884
+        },
+        "2": {
+          "L_at_min_m": 45.81174876284213,
+          "P0_min_N": 924368.8268012835,
+          "P0_min_with_derived_constants_N": 924371.7564292664,
+          "P_in_buckle_N": 596473.0033054012,
+          "amplitude_at_min_m": 0.750860062047664,
+          "derived_minus_published_percent": 0.00031693279759739717,
+          "moment_at_min_Nm": 223119.11788043025
+        },
+        "3": {
+          "L_at_min_m": 42.7565364952582,
+          "P0_min_N": 912926.4929780597,
+          "P0_min_with_derived_constants_N": 913220.9324520313,
+          "P_in_buckle_N": 590778.1220744082,
+          "amplitude_at_min_m": 1.062818537766355,
+          "derived_minus_published_percent": 0.03225226524110571,
+          "moment_at_min_Nm": 256158.24267630768
+        },
+        "4": {
+          "L_at_min_m": 38.8361736430236,
+          "P0_min_N": 914381.5652381832,
+          "P0_min_with_derived_constants_N": 913597.051430924,
+          "P_in_buckle_N": 592872.1307481331,
+          "amplitude_at_min_m": 0.7339420503442502,
+          "derived_minus_published_percent": -0.08579720294939593,
+          "moment_at_min_Nm": 218558.73467147216
+        },
+        "inf": {
+          "L_at_min_m": 35.059492771108424,
+          "P0_min_N": 1357913.2255903366,
+          "P0_min_with_derived_constants_N": 1357913.0997816797,
+          "P_in_buckle_N": 1018434.9049952324,
+          "amplitude_at_min_m": 0.20715865261347716,
+          "derived_minus_published_percent": -9.264852462090561e-06,
+          "moment_at_min_Nm": 60845.797933891525
+        }
+      },
+      "mu_axial": 0.3,
+      "mu_lateral": 0.7,
+      "screening_result": "BELOW_HOBBS_MINIMUM",
+      "with_derived_constants": {
+        "P0_min_governing_N": 913220.9324520313,
+        "available_over_P0_min": 0.9629878330267431,
+        "governing_mode": "3"
+      }
+    },
+    {
+      "P0_min_governing_N": 1043731.1501794525,
+      "available_compression_N": 879420.6468166433,
+      "available_over_P0_min": 0.8425739201761309,
+      "axial": "LB",
+      "governing_mode": "3",
+      "lateral": "UB",
+      "modes": {
+        "1": {
+          "L_at_min_m": 60.6871569035243,
+          "P0_min_N": 1083863.7504872316,
+          "P0_min_with_derived_constants_N": 1083794.6890011474,
+          "P_in_buckle_N": 695324.4842485434,
+          "amplitude_at_min_m": 1.437257456169292,
+          "derived_minus_published_percent": -0.006371786680124844,
+          "moment_at_min_Nm": 356684.2950804869
+        },
+        "2": {
+          "L_at_min_m": 42.91146878961432,
+          "P0_min_N": 1056047.3729789874,
+          "P0_min_with_derived_constants_N": 1056050.7035210382,
+          "P_in_buckle_N": 679826.0039995019,
+          "amplitude_at_min_m": 0.8257469981533702,
+          "derived_minus_published_percent": 0.00031537809155025083,
+          "moment_at_min_Nm": 279660.9080937917
+        },
+        "3": {
+          "L_at_min_m": 40.044485204265385,
+          "P0_min_N": 1043731.1501794525,
+          "P0_min_with_derived_constants_N": 1044065.3165322449,
+          "P_in_buckle_N": 673509.9402032632,
+          "amplitude_at_min_m": 1.168212554507799,
+          "derived_minus_published_percent": 0.03201651620103086,
+          "moment_at_min_Nm": 320989.39881701325
+        },
+        "4": {
+          "L_at_min_m": 36.3694603898109,
+          "P0_min_N": 1045911.7323299443,
+          "P0_min_with_derived_constants_N": 1045020.0069513062,
+          "P_in_buckle_N": 676021.0033399636,
+          "amplitude_at_min_m": 0.8064276758929048,
+          "derived_minus_published_percent": -0.08525818681195485,
+          "moment_at_min_Nm": 273823.6620250783
+        },
+        "inf": {
+          "L_at_min_m": 32.068610148391116,
+          "P0_min_N": 1623016.7362191186,
+          "P0_min_with_derived_constants_N": 1623016.5858490125,
+          "P_in_buckle_N": 1217262.5382281835,
+          "amplitude_at_min_m": 0.20715865158109767,
+          "derived_minus_published_percent": -9.264852465497624e-06,
+          "moment_at_min_Nm": 72724.63826715433
+        }
+      },
+      "mu_axial": 0.3,
+      "mu_lateral": 1.0,
+      "screening_result": "BELOW_HOBBS_MINIMUM",
+      "with_derived_constants": {
+        "P0_min_governing_N": 1044065.3165322449,
+        "available_over_P0_min": 0.8423042437014843,
+        "governing_mode": "3"
+      }
+    },
+    {
+      "P0_min_governing_N": 870882.0214358668,
+      "available_compression_N": 1465701.078027739,
+      "available_over_P0_min": 1.6830076198049928,
+      "axial": "BE",
+      "governing_mode": "4",
+      "lateral": "LB",
+      "modes": {
+        "1": {
+          "L_at_min_m": 65.84494242189297,
+          "P0_min_N": 912856.7539837422,
+          "P0_min_with_derived_constants_N": 912797.3502562508,
+          "P_in_buckle_N": 590658.2329391681,
+          "amplitude_at_min_m": 0.9958801952147001,
+          "derived_minus_published_percent": -0.006507453358059309,
+          "moment_at_min_Nm": 209944.86293898616
+        },
+        "2": {
+          "L_at_min_m": 46.60337613094285,
+          "P0_min_N": 884725.284853703,
+          "P0_min_with_derived_constants_N": 884728.1446081627,
+          "P_in_buckle_N": 576381.1551469028,
+          "amplitude_at_min_m": 0.5743716652679459,
+          "derived_minus_published_percent": 0.0003232364338013128,
+          "moment_at_min_Nm": 164926.24362069758
+        },
+        "3": {
+          "L_at_min_m": 43.520615078217034,
+          "P0_min_N": 871220.9139070131,
+          "P0_min_with_derived_constants_N": 871510.1591102593,
+          "P_in_buckle_N": 570215.9883208399,
+          "amplitude_at_min_m": 0.8148939854181657,
+          "derived_minus_published_percent": 0.03319998391096948,
+          "moment_at_min_Nm": 189568.1243871804
+        },
+        "4": {
+          "L_at_min_m": 39.54650345106039,
+          "P0_min_N": 870882.0214358668,
+          "P0_min_with_derived_constants_N": 870116.0745108717,
+          "P_in_buckle_N": 571765.2048187176,
+          "amplitude_at_min_m": 0.5636640824721255,
+          "derived_minus_published_percent": -0.08795071044552169,
+          "moment_at_min_Nm": 161876.36566578687
+        },
+        "inf": {
+          "L_at_min_m": 38.13621930039551,
+          "P0_min_N": 1147646.1401597965,
+          "P0_min_with_derived_constants_N": 1147646.0338320748,
+          "P_in_buckle_N": 860734.5978077679,
+          "amplitude_at_min_m": 0.20715865035736789,
+          "derived_minus_published_percent": -9.264852457173633e-06,
+          "moment_at_min_Nm": 51424.08472615705
+        }
+      },
+      "mu_axial": 0.5,
+      "mu_lateral": 0.5,
+      "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
+      "with_derived_constants": {
+        "P0_min_governing_N": 870116.0745108717,
+        "available_over_P0_min": 1.684489139970975,
+        "governing_mode": "4"
+      }
+    },
+    {
+      "P0_min_governing_N": 991267.6424576791,
+      "available_compression_N": 1465701.078027739,
+      "available_over_P0_min": 1.4786128541367325,
+      "axial": "BE",
+      "governing_mode": "3",
+      "lateral": "BE",
+      "modes": {
+        "1": {
+          "L_at_min_m": 61.89783261652941,
+          "P0_min_N": 1035755.4750985478,
+          "P0_min_with_derived_constants_N": 1035688.5134072474,
+          "P_in_buckle_N": 668390.4280252904,
+          "amplitude_at_min_m": 1.088797741911856,
+          "derived_minus_published_percent": -0.0064650096388835,
+          "moment_at_min_Nm": 259740.2942684084
+        },
+        "2": {
+          "L_at_min_m": 43.79582744745733,
+          "P0_min_N": 1005496.6390430809,
+          "P0_min_with_derived_constants_N": 1005499.8646560678,
+          "P_in_buckle_N": 652648.0739439868,
+          "amplitude_at_min_m": 0.6271659442833292,
+          "derived_minus_published_percent": 0.0003207979879494227,
+          "moment_at_min_Nm": 203914.69101066247
+        },
+        "3": {
+          "L_at_min_m": 40.889166782061366,
+          "P0_min_N": 991267.6424576791,
+          "P0_min_with_derived_constants_N": 991593.1252089511,
+          "P_in_buckle_N": 645970.846217756,
+          "amplitude_at_min_m": 0.8889597402086833,
+          "derived_minus_published_percent": 0.03283500210547994,
+          "moment_at_min_Nm": 234271.6957711982
+        },
+        "4": {
+          "L_at_min_m": 37.14912270387708,
+          "P0_min_N": 991637.3404445307,
+          "P0_min_with_derived_constants_N": 990773.385956547,
+          "P_in_buckle_N": 647942.9667275159,
+          "amplitude_at_min_m": 0.6144835801205878,
+          "derived_minus_published_percent": -0.08712403746277105,
+          "moment_at_min_Nm": 199982.69812655234
+        },
+        "inf": {
+          "L_at_min_m": 35.059492771108424,
+          "P0_min_N": 1357913.2255903366,
+          "P0_min_with_derived_constants_N": 1357913.0997816797,
+          "P_in_buckle_N": 1018434.9049952324,
+          "amplitude_at_min_m": 0.20715865261347716,
+          "derived_minus_published_percent": -9.264852462090561e-06,
+          "moment_at_min_Nm": 60845.797933891525
+        }
+      },
+      "mu_axial": 0.5,
+      "mu_lateral": 0.7,
+      "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
+      "with_derived_constants": {
+        "P0_min_governing_N": 990773.385956547,
+        "available_over_P0_min": 1.4793504738852776,
+        "governing_mode": "4"
+      }
+    },
+    {
+      "P0_min_governing_N": 1135318.6703116933,
+      "available_compression_N": 1465701.078027739,
+      "available_over_P0_min": 1.291004117483016,
+      "axial": "BE",
+      "governing_mode": "3",
+      "lateral": "UB",
+      "modes": {
+        "1": {
+          "L_at_min_m": 57.979000861279886,
+          "P0_min_N": 1183320.2383605305,
+          "P0_min_with_derived_constants_N": 1183244.1836113152,
+          "P_in_buckle_N": 761797.6915283646,
+          "amplitude_at_min_m": 1.1973753423531035,
+          "derived_minus_published_percent": -0.006427233030394806,
+          "moment_at_min_Nm": 325560.6131055865
+        },
+        "2": {
+          "L_at_min_m": 41.01198095150272,
+          "P0_min_N": 1150446.9994898434,
+          "P0_min_with_derived_constants_N": 1150450.6649517196,
+          "P_in_buckle_N": 744257.1897028134,
+          "amplitude_at_min_m": 0.688963908026771,
+          "derived_minus_published_percent": 0.0003186119723744081,
+          "moment_at_min_Nm": 255450.34734590983
+        },
+        "3": {
+          "L_at_min_m": 38.2824514609233,
+          "P0_min_N": 1135318.6703116933,
+          "P0_min_with_derived_constants_N": 1135687.7173866879,
+          "P_in_buckle_N": 736936.3152832647,
+          "amplitude_at_min_m": 0.9757756396073288,
+          "derived_minus_published_percent": 0.032506034177454235,
+          "moment_at_min_Nm": 293362.5963595358
+        },
+        "4": {
+          "L_at_min_m": 34.77591317817431,
+          "P0_min_N": 1136523.8573873767,
+          "P0_min_with_derived_constants_N": 1135542.1733982363,
+          "P_in_buckle_N": 739395.5261513481,
+          "amplitude_at_min_m": 0.6741121667239061,
+          "derived_minus_published_percent": -0.08637601250158687,
+          "moment_at_min_Nm": 250353.89070304699
+        },
+        "inf": {
+          "L_at_min_m": 32.068610148391116,
+          "P0_min_N": 1623016.7362191186,
+          "P0_min_with_derived_constants_N": 1623016.5858490125,
+          "P_in_buckle_N": 1217262.5382281835,
+          "amplitude_at_min_m": 0.20715865158109767,
+          "derived_minus_published_percent": -9.264852465497624e-06,
+          "moment_at_min_Nm": 72724.63826715433
+        }
+      },
+      "mu_axial": 0.5,
+      "mu_lateral": 1.0,
+      "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
+      "with_derived_constants": {
+        "P0_min_governing_N": 1135542.1733982363,
+        "available_over_P0_min": 1.2907500155995664,
+        "governing_mode": "4"
+      }
+    },
+    {
+      "P0_min_governing_N": 931885.8238878865,
+      "available_compression_N": 2345121.7248443826,
+      "available_over_P0_min": 2.5165333184921588,
+      "axial": "UB",
+      "governing_mode": "4",
+      "lateral": "LB",
+      "modes": {
+        "1": {
+          "L_at_min_m": 63.19162563662594,
+          "P0_min_N": 984903.3017851362,
+          "P0_min_with_derived_constants_N": 984838.220232591,
+          "P_in_buckle_N": 641301.1967301292,
+          "amplitude_at_min_m": 0.8448031385328317,
+          "derived_minus_published_percent": -0.006607912921728513,
+          "moment_at_min_Nm": 193365.7108243027
+        },
+        "2": {
+          "L_at_min_m": 44.761638356438496,
+          "P0_min_N": 950850.9531536142,
+          "P0_min_with_derived_constants_N": 950854.0807738855,
+          "P_in_buckle_N": 624787.8630818614,
+          "amplitude_at_min_m": 0.4888182190691705,
+          "derived_minus_published_percent": 0.0003289285519373478,
+          "moment_at_min_Nm": 152148.2481161484
+        },
+        "3": {
+          "L_at_min_m": 41.82597351047093,
+          "P0_min_N": 933884.7702222097,
+          "P0_min_with_derived_constants_N": 934202.6940945473,
+          "P_in_buckle_N": 617358.3456814808,
+          "amplitude_at_min_m": 0.6951927689096302,
+          "derived_minus_published_percent": 0.034043158478953776,
+          "moment_at_min_Nm": 175092.43400968664
+        },
+        "4": {
+          "L_at_min_m": 38.02301794417613,
+          "P0_min_N": 931885.8238878865,
+          "P0_min_with_derived_constants_N": 931048.5604913799,
+          "P_in_buckle_N": 618501.4687758061,
+          "amplitude_at_min_m": 0.48169743778614893,
+          "derived_minus_published_percent": -0.08984613512129966,
+          "moment_at_min_Nm": 149644.38735028714
+        },
+        "inf": {
+          "L_at_min_m": 38.13621930039551,
+          "P0_min_N": 1147646.1401597965,
+          "P0_min_with_derived_constants_N": 1147646.0338320748,
+          "P_in_buckle_N": 860734.5978077679,
+          "amplitude_at_min_m": 0.20715865035736789,
+          "derived_minus_published_percent": -9.264852457173633e-06,
+          "moment_at_min_Nm": 51424.08472615705
+        }
+      },
+      "mu_axial": 0.8,
+      "mu_lateral": 0.5,
+      "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
+      "with_derived_constants": {
+        "P0_min_governing_N": 931048.5604913799,
+        "available_over_P0_min": 2.5187963596729013,
+        "governing_mode": "4"
+      }
+    },
+    {
+      "P0_min_governing_N": 1063970.5837633284,
+      "available_compression_N": 2345121.7248443826,
+      "available_over_P0_min": 2.204122708495892,
+      "axial": "UB",
+      "governing_mode": "4",
+      "lateral": "BE",
+      "modes": {
+        "1": {
+          "L_at_min_m": 59.38629644251468,
+          "P0_min_N": 1119203.827304833,
+          "P0_min_with_derived_constants_N": 1119130.5172119066,
+          "P_in_buckle_N": 726120.3738164818,
+          "amplitude_at_min_m": 0.9225510551515439,
+          "derived_minus_published_percent": -0.006550200342240599,
+          "moment_at_min_Nm": 239089.73322011993
+        },
+        "2": {
+          "L_at_min_m": 42.046155664888744,
+          "P0_min_N": 1082916.9141170809,
+          "P0_min_with_derived_constants_N": 1082920.4408802907,
+          "P_in_buckle_N": 708095.6803486958,
+          "amplitude_at_min_m": 0.5327907779081514,
+          "derived_minus_published_percent": 0.0003256725575032419,
+          "moment_at_min_Nm": 187947.10097857917
+        },
+        "3": {
+          "L_at_min_m": 39.27462466105945,
+          "P0_min_N": 1065188.5033641865,
+          "P0_min_with_derived_constants_N": 1065546.0063427105,
+          "P_in_buckle_N": 700172.9895741271,
+          "amplitude_at_min_m": 0.7566538089410284,
+          "derived_minus_published_percent": 0.03356241429520297,
+          "moment_at_min_Nm": 216136.13751972368
+        },
+        "4": {
+          "L_at_min_m": 35.69458110594675,
+          "P0_min_N": 1063970.5837633284,
+          "P0_min_with_derived_constants_N": 1063026.1183786395,
+          "P_in_buckle_N": 701825.7929018566,
+          "amplitude_at_min_m": 0.5237513947986384,
+          "derived_minus_published_percent": -0.0887679978283136,
+          "moment_at_min_Nm": 184628.98347255765
+        },
+        "inf": {
+          "L_at_min_m": 35.059492771108424,
+          "P0_min_N": 1357913.2255903366,
+          "P0_min_with_derived_constants_N": 1357913.0997816797,
+          "P_in_buckle_N": 1018434.9049952324,
+          "amplitude_at_min_m": 0.20715865261347716,
+          "derived_minus_published_percent": -9.264852462090561e-06,
+          "moment_at_min_Nm": 60845.797933891525
+        }
+      },
+      "mu_axial": 0.8,
+      "mu_lateral": 0.7,
+      "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
+      "with_derived_constants": {
+        "P0_min_governing_N": 1063026.1183786395,
+        "available_over_P0_min": 2.2060810024322217,
+        "governing_mode": "4"
+      }
+    },
+    {
+      "P0_min_governing_N": 1222432.623837625,
+      "available_compression_N": 2345121.7248443826,
+      "available_over_P0_min": 1.9184057093324793,
+      "axial": "UB",
+      "governing_mode": "4",
+      "lateral": "UB",
+      "modes": {
+        "1": {
+          "L_at_min_m": 55.61268826566668,
+          "P0_min_N": 1280396.4515806597,
+          "P0_min_with_derived_constants_N": 1280313.2451058957,
+          "P_in_buckle_N": 828005.7034809359,
+          "amplitude_at_min_m": 1.013544819979944,
+          "derived_minus_published_percent": -0.006498493076993511,
+          "moment_at_min_Nm": 299528.5207260714
+        },
+        "2": {
+          "L_at_min_m": 39.35856558982388,
+          "P0_min_N": 1241370.8004136393,
+          "P0_min_with_derived_constants_N": 1241374.806605842,
+          "P_in_buckle_N": 808101.6770445135,
+          "amplitude_at_min_m": 0.5844004382669816,
+          "derived_minus_published_percent": 0.00032272325088884824,
+          "moment_at_min_Nm": 235268.36167399978
+        },
+        "3": {
+          "L_at_min_m": 36.75317948305138,
+          "P0_min_N": 1222712.8542328626,
+          "P0_min_with_derived_constants_N": 1223117.8576999349,
+          "P_in_buckle_N": 799538.919081928,
+          "amplitude_at_min_m": 0.828954457728452,
+          "derived_minus_published_percent": 0.03312335072541367,
+          "moment_at_min_Nm": 270392.779692786
+        },
+        "4": {
+          "L_at_min_m": 33.39583401701586,
+          "P0_min_N": 1222432.623837625,
+          "P0_min_with_derived_constants_N": 1221359.6038628248,
+          "P_in_buckle_N": 801769.1035883137,
+          "amplitude_at_min_m": 0.5733069008492415,
+          "derived_minus_published_percent": -0.08777743279065074,
+          "moment_at_min_Nm": 230877.6253811168
+        },
+        "inf": {
+          "L_at_min_m": 32.068610148391116,
+          "P0_min_N": 1623016.7362191186,
+          "P0_min_with_derived_constants_N": 1623016.5858490125,
+          "P_in_buckle_N": 1217262.5382281835,
+          "amplitude_at_min_m": 0.20715865158109767,
+          "derived_minus_published_percent": -9.264852465497624e-06,
+          "moment_at_min_Nm": 72724.63826715433
+        }
+      },
+      "mu_axial": 0.8,
+      "mu_lateral": 1.0,
+      "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
+      "with_derived_constants": {
+        "P0_min_governing_N": 1221359.6038628248,
+        "available_over_P0_min": 1.920091116021364,
+        "governing_mode": "4"
+      }
+    }
+  ],
+  "schema_version": "engiproof.e1.hobbs_screening/0.1"
+}

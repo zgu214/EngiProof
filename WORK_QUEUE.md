@@ -61,3 +61,12 @@ Parallel/secondary. Keep evidence capture synchronized without displacing engine
 5. **Final source audit.** Check every number against its repository artifact, and every citation against its publisher record.
 6. **Final PDF review.**
 
+
+## Q12 — E1 lateral buckling (engineering case)
+
+**State (28 Sep 2026): phase 1 done** on branch `e1/lateral-buckling-phase1` (D-011). Paper A is frozen and is not touched by this track.
+
+- G1 effective axial force and G2 Hobbs screening: done, CONDITIONAL / NOT_GRANTED; E1-D001 and E1-D002 OPEN.
+- G0 inventory of the owner's FE scripts and G3 comparison: need folder access from the owner.
+- G4 independent open-source beam-on-friction model: next, can start without the owner.
+- G5 project cases (rogue / sleeper): private overlay only; compare on a common load step and location.

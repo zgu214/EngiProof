@@ -1,0 +1,44 @@
+{
+  "schema_version": "engiproof.e1_reference_case/0.1",
+  "case_id": "E1-REF",
+  "description": "Synthetic straight reference pipe for E1 phase 1. Cross-section, material and load levels are typical of a 10-inch HP/HT flowline; everything that would identify a project (route, bathymetry, soil data, KP positions, sleeper layout, FE results) is excluded.",
+  "provenance_labels": {
+    "OWNER_E1_DECK": "Value taken from the owner's E1 working presentation (private; not in the repository). Only generic pipe cross-section, material and load-level values are used.",
+    "ASSUMED": "Synthetic value chosen for this reference case. It is not a project value and not derived from a standard.",
+    "CONSTANT": "Physical constant."
+  },
+  "pipe": {
+    "outer_diameter_m": {"value": 0.2731, "label": "OWNER_E1_DECK"},
+    "wall_thickness_m": {"value": 0.0254, "label": "OWNER_E1_DECK"},
+    "concrete_thickness_m": {"value": 0.025, "label": "OWNER_E1_DECK"},
+    "youngs_modulus_Pa": {"value": 207e9, "label": "OWNER_E1_DECK"},
+    "poisson_ratio": {"value": 0.30, "label": "OWNER_E1_DECK"},
+    "thermal_expansion_per_C": {"value": 1.17e-5, "label": "OWNER_E1_DECK"},
+    "steel_density_kg_m3": {"value": 7850.0, "label": "ASSUMED"},
+    "concrete_density_kg_m3": {"value": 3040.0, "label": "ASSUMED"},
+    "other_coatings": {"value": "none", "label": "ASSUMED"},
+    "bending_stiffness_from": {"value": "steel only (concrete stiffening ignored)", "label": "ASSUMED"}
+  },
+  "environment": {
+    "seawater_density_kg_m3": {"value": 1025.0, "label": "ASSUMED"},
+    "gravity_m_s2": {"value": 9.81, "label": "CONSTANT"},
+    "water_depth_m": {"value": 265.0, "label": "ASSUMED", "note": "used only to show that the fully restrained force does not depend on a constant external pressure"},
+    "ambient_temperature_C": {"value": 4.0, "label": "ASSUMED"}
+  },
+  "pipeline": {
+    "length_m": {"value": 4200.0, "label": "ASSUMED", "note": "order of the E1 route length; straight and level here"},
+    "residual_lay_tension_N": {"value": 0.0, "label": "ASSUMED"}
+  },
+  "load_steps": [
+    {"id": "HYDROTEST", "internal_pressure_change_Pa": {"value": 250e5, "label": "OWNER_E1_DECK"}, "temperature_C": {"value": 4.0, "label": "ASSUMED"},
+     "content_density_kg_m3": {"value": 1025.0, "label": "ASSUMED"}},
+    {"id": "OPERATION", "internal_pressure_change_Pa": {"value": 200e5, "label": "OWNER_E1_DECK", "note": "inlet value"}, "temperature_C": {"value": 120.0, "label": "OWNER_E1_DECK", "note": "inlet value"},
+     "content_density_kg_m3": {"value": 0.0, "label": "ASSUMED", "note": "lower bound on submerged weight"}}
+  ],
+  "friction": {
+    "label": "ASSUMED",
+    "note": "Synthetic bounding values for screening. Not derived from DNV-RP-F114 or from any soil data.",
+    "axial": {"LB": 0.3, "BE": 0.5, "UB": 0.8},
+    "lateral": {"LB": 0.5, "BE": 0.7, "UB": 1.0}
+  }
+}

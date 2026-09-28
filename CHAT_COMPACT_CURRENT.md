@@ -240,3 +240,7 @@ PR #7 merged (eeb84fc). Hardening PR: G2 taxonomy (19 proposed labels), G3 inges
 G3 closed: owner-run local intakes give machine-generated ingestion summaries for P40–P44 (f651f07). F22: engiproof.cmd swallowed exit codes, fixed. Matrix 20/4/3/3. PR #8 ready on the owner's yes.
 P45 Windows verify re-run after F22 fix (bab6764): PASS with exit codes checked; pre-F22 banner superseded (D-006 addendum).
 PR #9 merged (36dfdcb, Draft v0.2.1). Evidence gathering closed; active stage Q11 = submission refinement (AES/elsarticle, figures/tables, compression, references, source audit, PDF review). No P46.
+
+## E1 lateral buckling (added 28 September 2026)
+
+Paper A is submitted and frozen. Engineering work continues in `engineering/E1/` (D-011, WORK_QUEUE Q12): phase 1 (G1 effective axial force, G2 Hobbs 1984 constants and screening) is done, CONDITIONAL / NOT_GRANTED, with E1-D001 and E1-D002 OPEN. E1 is not registered in `engiproof/registry.json`; its test `tests/test_e1_lateral_buckling.py` reruns the runner in a sandbox. Next: G4 independent beam-on-friction model; G0/G3 need the owner's FE script folder.

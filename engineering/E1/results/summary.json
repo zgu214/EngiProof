@@ -1,0 +1,73 @@
+{
+  "case_id": "E1",
+  "constants": {
+    "largest_relative_difference": {
+      "constant": "k5",
+      "derived_value": 0.14935313719559248,
+      "mode": "4",
+      "published_printed": "0.1483",
+      "relative_difference_percent": 0.7101397138182712
+    },
+    "status_counts": {
+      "COMPARED": 9,
+      "NOT_APPLICABLE": 1,
+      "REPRODUCED": 15
+    }
+  },
+  "discrepancies_raised": [
+    "E1-D001",
+    "E1-D002"
+  ],
+  "effect_of_E1_D001": {
+    "governing_mode_changes": [
+      "LB/LB",
+      "BE/BE",
+      "BE/UB"
+    ],
+    "max_abs_change_of_P0_min_percent": 0.08984613512129966,
+    "note": "Published equations evaluated with the independently derived constants instead of the printed ones.",
+    "screening_result_changes": []
+  },
+  "effective_force": {
+    "HYDROTEST": {
+      "S0_published_dnv_N": -388122.48806079087,
+      "status": "REPRODUCED",
+      "thin_wall_pressure_term_ratio": 0.6376369485255061
+    },
+    "OPERATION": {
+      "S0_published_dnv_N": -5863448.365390554,
+      "status": "REPRODUCED",
+      "thin_wall_pressure_term_ratio": 0.6376369485255062
+    }
+  },
+  "evidence_status": "CONDITIONAL",
+  "phase": "PHASE_1 (G1 effective force, G2 Hobbs)",
+  "provenance_sha256_lf": {
+    "engineering/E1/effective_force.py": "50ab82407ef64b9046dd57150d3823af72e01287aa03a337fff7666b82f1a7e0",
+    "engineering/E1/hobbs_derivation.py": "00c4ffe71a113e689291fd94d03ce0bfe87a3c656fa7da26a9d0cb6f45981986",
+    "engineering/E1/hobbs_published.py": "1e9abd5ff66372c11102d6f9c3aa24dbd0d93e2f2a0aa3e8011e0cb3e6bcabc8",
+    "engineering/E1/reference_case.json": "0ce60f97a0cc80b62e1e99174cac5163853279c631dd87721f1df8dfe47d8b9a",
+    "engineering/E1/run_case.py": "f8fc1bc7d55c8e9b785b75e4064bd8484445e9f8682f06034df71f9597c4179d"
+  },
+  "qualification": "NOT_GRANTED",
+  "schema_version": "engiproof.e1.summary/0.1",
+  "screening_range": {
+    "highest_ratio": {
+      "available_over_P0_min": 2.5165333184921588,
+      "axial": "UB",
+      "governing_mode": "4",
+      "lateral": "LB"
+    },
+    "lowest_ratio": {
+      "available_over_P0_min": 0.8425739201761309,
+      "axial": "LB",
+      "governing_mode": "3",
+      "lateral": "UB"
+    }
+  },
+  "why_conditional": [
+    "Hobbs (1984) constants transcribed from secondary documents; primary source not checked.",
+    "DNV effective-force formula written from the standard's published form; standard not in hand.",
+    "Reference case is synthetic; no project data."
+  ]
+}
