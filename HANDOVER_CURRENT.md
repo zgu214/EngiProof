@@ -495,3 +495,12 @@ Active task: Paper A readiness review across P40–P45 (WORK_QUEUE Q6). Create P
 - Paper A evidence gathering is closed. The active stage is submission-quality refinement (WORK_QUEUE Q11): journal format, figures and tables, wording compression, reproducibility references, final source audit, final PDF review.
 - No new evidence cases and no P46. P40–P45 evidence, decisions and qualification are frozen for this stage.
 
+## Maintenance — local run-output hygiene (5 December 2026)
+
+Removed the tracked TEST_RUN.log from the current branch. Git ignore rules and
+the release-manifest file selector now exclude .dat and .log files, including
+uppercase extensions. Existing engineering input files and frozen calculation
+results are unchanged. The only tracked YAML file is the CI workflow; no Abaqus
+INP, OrcaFlex YAML or DAT file was present in the reviewed repository history.
+This maintenance commit does not rewrite historical commits or replace release
+archives. Historical release manifests remain records of their original bundles.

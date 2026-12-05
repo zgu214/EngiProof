@@ -9,7 +9,7 @@ EXCLUDED_DIRS = {
     ".git", ".venv", "__pycache__", ".pytest_cache", ".mypy_cache",
     ".ruff_cache", ".idea", ".vscode", "private_sources", "client_data",
 }
-EXCLUDED_SUFFIXES = {".pyc", ".pyo", ".pyd", ".odb", ".sim", ".pdf", ".zip"}
+EXCLUDED_SUFFIXES = {".pyc", ".pyo", ".pyd", ".odb", ".sim", ".pdf", ".zip", ".dat", ".log"}
 EXCLUDED_NAMES = {"SHA256SUMS.txt", "RELEASE_MANIFEST.json"}
 
 

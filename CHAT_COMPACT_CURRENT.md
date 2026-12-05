@@ -240,3 +240,13 @@ PR #7 merged (eeb84fc). Hardening PR: G2 taxonomy (19 proposed labels), G3 inges
 G3 closed: owner-run local intakes give machine-generated ingestion summaries for P40–P44 (f651f07). F22: engiproof.cmd swallowed exit codes, fixed. Matrix 20/4/3/3. PR #8 ready on the owner's yes.
 P45 Windows verify re-run after F22 fix (bab6764): PASS with exit codes checked; pre-F22 banner superseded (D-006 addendum).
 PR #9 merged (36dfdcb, Draft v0.2.1). Evidence gathering closed; active stage Q11 = submission refinement (AES/elsarticle, figures/tables, compression, references, source audit, PDF review). No P46.
+
+## Maintenance — local run-output hygiene (5 December 2026)
+
+Removed the tracked TEST_RUN.log from the current branch. Git ignore rules and
+the release-manifest file selector now exclude .dat and .log files, including
+uppercase extensions. Existing engineering input files and frozen calculation
+results are unchanged. The only tracked YAML file is the CI workflow; no Abaqus
+INP, OrcaFlex YAML or DAT file was present in the reviewed repository history.
+This maintenance commit does not rewrite historical commits or replace release
+archives. Historical release manifests remain records of their original bundles.
