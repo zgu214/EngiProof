@@ -180,7 +180,8 @@ class CaseEvidenceTests(unittest.TestCase):
 
     def test_runner_reproduces_frozen_results_without_writing_them(self):
         from engiproof.isolation import reproduce_against_frozen, sandbox
-        manifest = {"paper_id": "E1", "runner": MANIFEST["runner"], "result_files": MANIFEST["result_files"]}
+        manifest = {"paper_id": "E1", "runner": MANIFEST["runner"], "result_files": MANIFEST["result_files"],
+                    "verification_tolerance": MANIFEST["verification_tolerance"]}
         before = {rel: (ROOT / rel).read_bytes() for rel in MANIFEST["result_files"]}
         with sandbox(ROOT) as box:
             rep = reproduce_against_frozen(ROOT, manifest, box)

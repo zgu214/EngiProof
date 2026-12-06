@@ -29,6 +29,19 @@
      "note": "Reproduces the same values without citing Hobbs."}
   ],
   "runner": "engineering/E1/run_case.py",
+  "verification_tolerance": {
+    "purpose": "cross-platform recomputation equivalence",
+    "rel": 1e-09, "abs": 1e-12,
+    "statement": "Recomputation-equivalence tolerance only. The default (rel 1e-9, abs 1e-12) is unchanged. Two path-scoped entries cover the round-off residual of the G1 identity check. Not an engineering acceptance or validation tolerance.",
+    "path_tolerances": [
+      {"path_prefix": ".steps[0].lame_minus_dnv_N", "rel": 1e-09, "abs": 1e-06,
+       "artifacts": ["engineering/E1/results/effective_force_reference_case.json"],
+       "rationale": "lame_minus_dnv_N is the difference of two routes that are mathematically identical (E1-C002), so its value is cancellation noise on forces of order 1e6 N (frozen -1.7e-10 N). abs 1e-6 N is 1e-12 of the forces compared. The engineering statement, lame_relative_difference (about 1e-16), stays under the default tolerance."},
+      {"path_prefix": ".steps[1].lame_minus_dnv_N", "rel": 1e-09, "abs": 1e-06,
+       "artifacts": ["engineering/E1/results/effective_force_reference_case.json"],
+       "rationale": "As for step 0. CI on 6 December 2026 (Linux, Python 3.10, NumPy 2.2.6) regenerated 1.86e-9 N against the frozen 9.3e-10 N: a 0.5 relative change of round-off noise that the default abs 1e-12 flags as material."}
+    ]
+  },
   "source_contract": "engineering/E1/SOURCE.md",
   "inputs": ["engineering/E1/reference_case.json"],
   "result_files": [
