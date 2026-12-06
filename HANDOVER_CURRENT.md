@@ -499,3 +499,13 @@ Active task: Paper A readiness review across P40–P45 (WORK_QUEUE Q6). Create P
 ## E1 lateral buckling (added 28 September 2026)
 
 Paper A is submitted and frozen. Engineering work continues in `engineering/E1/` (D-011, WORK_QUEUE Q12): phase 1 (G1 effective axial force, G2 Hobbs 1984 constants and screening) is done, CONDITIONAL / NOT_GRANTED, with E1-D001 and E1-D002 OPEN. E1 is not registered in `engiproof/registry.json`; its test `tests/test_e1_lateral_buckling.py` reruns the runner in a sandbox. Next: G4 independent beam-on-friction model; G0/G3 need the owner's FE script folder.
+
+## Maintenance — local run-output hygiene (5 December 2026)
+
+Removed the tracked TEST_RUN.log from the current branch. Git ignore rules and
+the release-manifest file selector now exclude .dat and .log files, including
+uppercase extensions. Existing engineering input files and frozen calculation
+results are unchanged. The only tracked YAML file is the CI workflow; no Abaqus
+INP, OrcaFlex YAML or DAT file was present in the reviewed repository history.
+This maintenance commit does not rewrite historical commits or replace release
+archives. Historical release manifests remain records of their original bundles.
