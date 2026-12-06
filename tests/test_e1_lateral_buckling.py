@@ -191,3 +191,22 @@ class CaseEvidenceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HobbsShootingReviewTests(unittest.TestCase):
+    """Phase-1 review: a second INDEPENDENT route (shooting) must agree with hobbs_derivation."""
+
+    @classmethod
+    def setUpClass(cls):
+        spec = importlib.util.spec_from_file_location(
+            "e1_review_shooting", E1 / "review" / "hobbs_shooting_check.py")
+        cls.sc = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.sc)
+
+    def test_modes_1_to_4_agree_with_closed_form_derivation(self):
+        for mode in (1, 2, 3, 4):
+            shot = self.sc.constants(mode, h=2e-3)
+            ref = hd.derive_mode(mode)
+            for k in ("k1", "k2", "k3", "k4", "k5"):
+                with self.subTest(mode=mode, k=k):
+                    self.assertLess(abs(shot[k] - ref[k]) / abs(ref[k]), 1e-6)
