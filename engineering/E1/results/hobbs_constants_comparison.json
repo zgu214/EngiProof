@@ -1,0 +1,382 @@
+{
+  "case_id": "E1",
+  "derived": {
+    "evidence_class": "INDEPENDENT",
+    "geometry": {
+      "1": {
+        "closure": null,
+        "eigen_residual": 4.107825191113079e-15,
+        "friction_sign_consistent": true,
+        "nL_over_pi": 2.8605933062484064,
+        "side_lobe_over_L": null,
+        "total_length_over_L": 1.0
+      },
+      "2": {
+        "closure": null,
+        "eigen_residual": 6.661338147750939e-16,
+        "friction_sign_consistent": true,
+        "nL_over_pi": 2.0,
+        "side_lobe_over_L": null,
+        "total_length_over_L": 2.0
+      },
+      "3": {
+        "closure": null,
+        "eigen_residual": 5.329070518200751e-15,
+        "friction_sign_consistent": true,
+        "nL_over_pi": 1.8578387255258482,
+        "side_lobe_over_L": 0.7937375317510129,
+        "total_length_over_L": 2.587475063502026
+      },
+      "4": {
+        "closure": null,
+        "eigen_residual": 7.216449660063518e-15,
+        "friction_sign_consistent": true,
+        "nL_over_pi": 1.6891755918499358,
+        "side_lobe_over_L": 0.6090490970207736,
+        "total_length_over_L": 3.218098194041547
+      },
+      "inf": {
+        "closure": "v''' = 0 at lobe junctions (zero transverse shear)",
+        "eigen_residual": 5.206605838286016e-15,
+        "friction_sign_consistent": true,
+        "nL_over_pi": 2.0000000000000036,
+        "side_lobe_over_L": null,
+        "total_length_over_L": null
+      }
+    },
+    "module": "engineering/E1/hobbs_derivation.py"
+  },
+  "largest_relative_difference": {
+    "constant": "k5",
+    "derived_value": 0.14935313719559248,
+    "mode": "4",
+    "published_printed": "0.1483",
+    "relative_difference_percent": 0.7101397138182712
+  },
+  "published": {
+    "evidence_class": "PUBLISHED",
+    "source": "HOBBS-1984",
+    "transcribed_from": [
+      "SEC-TECNICO-THESIS",
+      "SEC-KHAIR-2015"
+    ]
+  },
+  "qualification": "NOT_GRANTED",
+  "rows": [
+    {
+      "absolute_difference": 0.002914225706547313,
+      "constant": "k1",
+      "derived_value": 80.76291422570655,
+      "half_unit_of_last_printed_digit": 0.005,
+      "mode": "1",
+      "published_printed": "80.76",
+      "published_value": 80.76,
+      "relative_difference_percent": 0.0036085013701675495,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": -3.001650346089516e-08,
+      "constant": "k2",
+      "derived_value": 6.387998349653911e-05,
+      "discrepancy": "E1-D001",
+      "half_unit_of_last_printed_digit": 5e-09,
+      "mode": "1",
+      "published_printed": "6.391 x 10^-5",
+      "published_value": 6.391e-05,
+      "relative_difference_percent": -0.04696683376763442,
+      "status": "COMPARED",
+      "within_printed_precision": false
+    },
+    {
+      "absolute_difference": 0.0,
+      "constant": "k3",
+      "derived_value": 0.5,
+      "half_unit_of_last_printed_digit": 0.0005,
+      "mode": "1",
+      "published_printed": "0.500",
+      "published_value": 0.5,
+      "relative_difference_percent": 0.0,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": -2.010479977785154e-07,
+      "constant": "k4",
+      "derived_value": 0.0024067989520022218,
+      "half_unit_of_last_printed_digit": 5e-07,
+      "mode": "1",
+      "published_printed": "2.407 x 10^-3",
+      "published_value": 0.0024070000000000003,
+      "relative_difference_percent": -0.008352638046469272,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": 9.731907590904143e-08,
+      "constant": "k5",
+      "derived_value": 0.0693800973190759,
+      "half_unit_of_last_printed_digit": 5e-06,
+      "mode": "1",
+      "published_printed": "0.06938",
+      "published_value": 0.06938,
+      "relative_difference_percent": 0.00014026963953450768,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": 0.0,
+      "constant": "k1",
+      "derived_value": 39.47841760435743,
+      "half_unit_of_last_printed_digit": 0.0,
+      "mode": "2",
+      "published_printed": "4π²",
+      "published_value": 39.47841760435743,
+      "relative_difference_percent": 0.0,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": 2.951491821480629e-09,
+      "constant": "k2",
+      "derived_value": 0.0001743029514918215,
+      "half_unit_of_last_printed_digit": 5.0000000000000004e-08,
+      "mode": "2",
+      "published_printed": "1.743 x 10^-4",
+      "published_value": 0.0001743,
+      "relative_difference_percent": 0.0016933401155941644,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": 0.0,
+      "constant": "k3",
+      "derived_value": 1.0,
+      "half_unit_of_last_printed_digit": 0.0005,
+      "mode": "2",
+      "published_printed": "1.000",
+      "published_value": 1.0,
+      "relative_difference_percent": 0.0,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": -4.6431121732398023e-07,
+      "constant": "k4",
+      "derived_value": 0.0055315356887826765,
+      "half_unit_of_last_printed_digit": 5e-07,
+      "mode": "2",
+      "published_printed": "5.532 x 10^-3",
+      "published_value": 0.0055320000000000005,
+      "relative_difference_percent": -0.008393189033332976,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": 4.1958975281489175e-05,
+      "constant": "k5",
+      "derived_value": 0.10884195897528148,
+      "half_unit_of_last_printed_digit": 5e-05,
+      "mode": "2",
+      "published_printed": "0.1088",
+      "published_value": 0.1088,
+      "relative_difference_percent": 0.03856523463372167,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": 0.005578450479596597,
+      "constant": "k1",
+      "derived_value": 34.0655784504796,
+      "discrepancy": "E1-D001",
+      "half_unit_of_last_printed_digit": 0.005,
+      "mode": "3",
+      "published_printed": "34.06",
+      "published_value": 34.06,
+      "relative_difference_percent": 0.016378304402808564,
+      "status": "COMPARED",
+      "within_printed_precision": false
+    },
+    {
+      "absolute_difference": 2.554136396019848e-07,
+      "constant": "k2",
+      "derived_value": 0.00016705541363960197,
+      "discrepancy": "E1-D001",
+      "half_unit_of_last_printed_digit": 5.0000000000000004e-08,
+      "mode": "3",
+      "published_printed": "1.668 x 10^-4",
+      "published_value": 0.0001668,
+      "relative_difference_percent": 0.1531256832146192,
+      "status": "COMPARED",
+      "within_printed_precision": false
+    },
+    {
+      "absolute_difference": -0.0002624682489871244,
+      "constant": "k3",
+      "derived_value": 1.293737531751013,
+      "half_unit_of_last_printed_digit": 0.0005,
+      "mode": "3",
+      "published_printed": "1.294",
+      "published_value": 1.294,
+      "relative_difference_percent": -0.020283481374584574,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": -3.805950970790263e-05,
+      "constant": "k4",
+      "derived_value": 0.010281940490292098,
+      "discrepancy": "E1-D001",
+      "half_unit_of_last_printed_digit": 5e-06,
+      "mode": "3",
+      "published_printed": "1.032 x 10^-2",
+      "published_value": 0.010320000000000001,
+      "relative_difference_percent": -0.3687936987199867,
+      "status": "COMPARED",
+      "within_printed_precision": false
+    },
+    {
+      "absolute_difference": 1.119174796448963e-06,
+      "constant": "k5",
+      "derived_value": 0.14340111917479645,
+      "half_unit_of_last_printed_digit": 5e-05,
+      "mode": "3",
+      "published_printed": "0.1434",
+      "published_value": 0.1434,
+      "relative_difference_percent": 0.0007804566223493465,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": -0.03891781037876285,
+      "constant": "k1",
+      "derived_value": 28.161082189621236,
+      "discrepancy": "E1-D001",
+      "half_unit_of_last_printed_digit": 0.005,
+      "mode": "4",
+      "published_printed": "28.20",
+      "published_value": 28.2,
+      "relative_difference_percent": -0.138006419782847,
+      "status": "COMPARED",
+      "within_printed_precision": false
+    },
+    {
+      "absolute_difference": -2.179014527377613e-07,
+      "constant": "k2",
+      "derived_value": 0.00021418209854726227,
+      "discrepancy": "E1-D001",
+      "half_unit_of_last_printed_digit": 5.0000000000000004e-08,
+      "mode": "4",
+      "published_printed": "2.144 x 10^-4",
+      "published_value": 0.00021440000000000003,
+      "relative_difference_percent": -0.1016331402694782,
+      "status": "COMPARED",
+      "within_printed_precision": false
+    },
+    {
+      "absolute_difference": 0.0010490970207734929,
+      "constant": "k3",
+      "derived_value": 1.6090490970207736,
+      "discrepancy": "E1-D001",
+      "half_unit_of_last_printed_digit": 0.0005,
+      "mode": "4",
+      "published_printed": "1.608",
+      "published_value": 1.608,
+      "relative_difference_percent": 0.06524235203815254,
+      "status": "COMPARED",
+      "within_printed_precision": false
+    },
+    {
+      "absolute_difference": 3.974242748758586e-05,
+      "constant": "k4",
+      "derived_value": 0.010509742427487586,
+      "discrepancy": "E1-D001",
+      "half_unit_of_last_printed_digit": 5e-06,
+      "mode": "4",
+      "published_printed": "1.047 x 10^-2",
+      "published_value": 0.01047,
+      "relative_difference_percent": 0.3795838346474294,
+      "status": "COMPARED",
+      "within_printed_precision": false
+    },
+    {
+      "absolute_difference": 0.0010531371955924962,
+      "constant": "k5",
+      "derived_value": 0.14935313719559248,
+      "discrepancy": "E1-D001",
+      "half_unit_of_last_printed_digit": 5e-05,
+      "mode": "4",
+      "published_printed": "0.1483",
+      "published_value": 0.1483,
+      "relative_difference_percent": 0.7101397138182712,
+      "status": "COMPARED",
+      "within_printed_precision": false
+    },
+    {
+      "absolute_difference": 1.3500311979441904e-13,
+      "constant": "k1",
+      "derived_value": 39.47841760435757,
+      "half_unit_of_last_printed_digit": 0.0,
+      "mode": "inf",
+      "published_printed": "4π²",
+      "published_value": 39.47841760435743,
+      "relative_difference_percent": 3.419668973244714e-13,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": -1.743645038196264e-11,
+      "constant": "k2",
+      "derived_value": 4.704998256354962e-05,
+      "half_unit_of_last_printed_digit": 5e-09,
+      "mode": "inf",
+      "published_printed": "4.705 x 10^-5",
+      "published_value": 4.7050000000000005e-05,
+      "relative_difference_percent": -3.705940570023941e-05,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "constant": "k3",
+      "derived_value": null,
+      "discrepancy": "E1-D002",
+      "half_unit_of_last_printed_digit": 5e-09,
+      "mode": "inf",
+      "note": "The infinite-mode equation has no k3 term; the printed entry is retained, not used.",
+      "published_printed": "4.705 x 10^-5",
+      "published_value": 4.7050000000000005e-05,
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "absolute_difference": 3.477065857893785e-08,
+      "constant": "k4",
+      "derived_value": 0.004449534770658578,
+      "half_unit_of_last_printed_digit": 5.0000000000000004e-08,
+      "mode": "inf",
+      "published_printed": "4.4495 x 10^-3",
+      "published_value": 0.0044494999999999995,
+      "relative_difference_percent": 0.0007814509176073234,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    },
+    {
+      "absolute_difference": 5.918211687175323e-07,
+      "constant": "k5",
+      "derived_value": 0.050660591821168714,
+      "half_unit_of_last_printed_digit": 5e-06,
+      "mode": "inf",
+      "published_printed": "0.05066",
+      "published_value": 0.05066,
+      "relative_difference_percent": 0.0011682218095490178,
+      "status": "REPRODUCED",
+      "within_printed_precision": true
+    }
+  ],
+  "schema_version": "engiproof.e1.hobbs_constants/0.1",
+  "status_counts": {
+    "COMPARED": 9,
+    "NOT_APPLICABLE": 1,
+    "REPRODUCED": 15
+  },
+  "status_rule": "REPRODUCED when |derived - published| <= half a unit of the last printed digit (exact for 4π²); otherwise COMPARED with the residual reported."
+}

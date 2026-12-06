@@ -120,3 +120,17 @@ Decided by Zhiqiang Gu on 28 September 2026.
 - Historical v0.1.x release manifests (`RELEASE_MANIFEST.json`, `SHA256SUMS.txt`) record the licence file of that release and are left unchanged.
 - Trademark (added 28 September 2026, owner's decision): `NOTICE` and the README state that EngiProof™ is a trademark of Zhiqiang Gu. Apache-2.0 does not grant permission to use the name, logo, or branding except as necessary to accurately describe the origin of the software; this is consistent with Apache-2.0 section 6. The ™ symbol claims the mark only. ® is not used unless the mark is registered. Registration (for example, a word mark at Patentstyret) is a separate decision for the owner.
 - Paper A target journal confirmed by the owner on 28 September 2026: Advances in Engineering Software. The stale pending owner action in PROJECT_STATE is closed.
+
+## D-011 — E1 lateral buckling: engineering-case track, phase 1
+
+Set up under the owner's delegation of 28 September 2026 ("use your own plan"). Paper A stays frozen; this track does not touch P40-P45 or the Paper A manuscript.
+
+- **Structure.** E1 lives in `engineering/E1/` with its own manifest (`case.json`, schema `engiproof.engineering_case/0.1`), source contract, runner, frozen results and tests (`tests/test_e1_lateral_buckling.py`). It is **not** registered in `engiproof/registry.json`: a case that rests on several published methods does not fit the single-PDF study schema, and registration would change repository-wide counts that the submitted Paper A reports. `verify-all` and the Paper A facts check are unchanged (6 studies; 20 of 20 facts). The E1 test reruns the runner in a sandbox with the same non-mutating comparator that `verify-all` uses.
+- **Independence order.** The independent references (G1, G2, later G4) are built before the owner's FE scripts are read (G0/G3), so they cannot be shaped by them.
+- **Public/private split.** The public reference case uses only generic pipe values from the owner's E1 presentation (cross-section, material, load levels); every other input is labelled ASSUMED. Route, bathymetry, soil, KP, sleeper layout and FE results stay out of the public repository (G5, private overlay).
+- **Phase-1 result.** Evidence status CONDITIONAL; qualification NOT_GRANTED. E1-C001 (Hobbs constants): 15 of 24 printed constants reproduced to printed precision by the independent derivation, 9 compared within 0.71% (E1-D001, OPEN), one not applicable (E1-D002, OPEN). E1-C002 (effective force): DNV form and Lamé integral identical to 5e-16.
+- **Awaiting the owner (not blocking further development):**
+  1. check the Hobbs (1984) constants and the DNV clause against the primary documents;
+  2. approve or change the proposed taxonomy labels of E1-D001 and E1-D002;
+  3. decide whether engineering cases get a registry schema (multi-source manifests);
+  4. give access to the FE script folder for G0/G3.

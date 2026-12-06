@@ -10,8 +10,8 @@
   "current_checkpoint": "P45_PHASE1_FROZEN",
   "last_green_verification": "28_VERIFY_P45_PHASE1_WINDOWS.bat",
   "last_green_status": "PASS",
-  "next_study": "PAPER_A_SUBMISSION_REFINEMENT",
-  "next_action": "EngiProof v0.2.0 released (tag v0.2.0 = d0d96eb; Zenodo version DOI 10.5281/zenodo.23017727, concept DOI 10.5281/zenodo.23017726). The AES submission-format check was accepted for package preparation (the official guide returned 403/429 to automated access; requirements were cross-checked against accessible AES/Elsevier materials). Next: Paper A submission package preparation (no further manuscript restructuring). No new evidence cases; no P46.",
+  "next_study": "E1_LATERAL_BUCKLING",
+  "next_action": "Paper A was submitted to Advances in Engineering Software on 28 Sep 2026 and is frozen unless the journal responds. Engineering development continues with E1 lateral buckling (engineering/E1, D-011): phase 1 (G1 effective force, G2 Hobbs) is done, CONDITIONAL / NOT_GRANTED. Next: G4 independent beam-on-friction model; G0/G3 need access to the owner's FE script folder.",
   "qualification": "NOT_GRANTED",
   "open_evidence_items": [
     "P40-D001",
@@ -44,7 +44,12 @@
   "last_confirmed_local_date": "2026-09-28",
   "pending_verification": null,
   "pending_owner_decisions": [],
-  "pending_owner_actions": [],
+  "pending_owner_actions": [
+    "E1: check Hobbs (1984) constants and the DNV effective-force clause against the primary documents",
+    "E1: review proposed taxonomy labels for E1-D001 and E1-D002",
+    "E1: decide whether engineering cases get a registry schema",
+    "E1: give access to the FE script folder (G0/G3)"
+  ],
   "zenodo_archiving": "Enabled for zgu214/EngiProof by the owner on 2026-09-28.",
   "latest_release": {
     "tag": "v0.2.0",
@@ -63,5 +68,17 @@
     "machine": "AMD64",
     "python": "3.12.10",
     "numpy": "2.5.3"
+  },
+  "active_engineering_case": {
+    "id": "E1",
+    "path": "engineering/E1",
+    "phase": "PHASE_1_DONE",
+    "evidence_status": "CONDITIONAL",
+    "qualification": "NOT_GRANTED",
+    "open_items": [
+      "E1-D001",
+      "E1-D002"
+    ],
+    "registered_in_framework": false
   }
 }

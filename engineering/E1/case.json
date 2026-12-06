@@ -1,0 +1,112 @@
+{
+  "schema_version": "engiproof.engineering_case/0.1",
+  "framework": "EngiProof",
+  "case_id": "E1",
+  "title": "Lateral buckling of a straight subsea pipeline: effective axial force and Hobbs (1984) screening",
+  "phase": "PHASE_1",
+  "evidence_status": "CONDITIONAL",
+  "qualification": "NOT_GRANTED",
+  "registered_in_framework": false,
+  "registration_note": "Engineering cases are not yet registered in engiproof/registry.json, so verify-all and the Paper A facts (which count repository studies) are unchanged. Registration needs a schema decision for multi-source cases (proposed D-011).",
+  "sources": [
+    {"id": "HOBBS-1984", "role": "PUBLISHED method: lateral buckling modes 1-4 and infinite",
+     "citation": "Hobbs, R.E. (1984). In-service buckling of heated pipelines. Journal of Transportation Engineering, 110(2), 175-189.",
+     "doi": "10.1061/(ASCE)0733-947X(1984)110:2(175)", "doi_status": "not resolved in this session",
+     "canonical_pdf": null, "sha256": null, "readiness": "PRIMARY_NOT_IN_HAND",
+     "transcribed_via": ["SEC-TECNICO-THESIS", "SEC-KHAIR-2015"]},
+    {"id": "DNV-EFF-FORCE", "role": "PUBLISHED formula: fully restrained effective axial force",
+     "citation": "DNV-RP-F110 Global buckling of submarine pipelines; DNV-ST-F101 Submarine pipeline systems (effective axial force of a fully restrained pipe).",
+     "canonical_pdf": null, "sha256": null, "readiness": "PRIMARY_NOT_IN_HAND",
+     "note": "Formula written in its widely published form; the owner holds both standards and can confirm clause and edition."},
+    {"id": "SEC-TECNICO-THESIS", "role": "secondary transcription of the Hobbs constants (Table 2-1, modes 1-4 and infinite)",
+     "citation": "A Comparative Study of Subsea Pipelines Lateral Buckling due to Thermal Expansion in HTHP Environments. MSc thesis, Instituto Superior Técnico, Universidade de Lisboa.",
+     "url": "https://fenix.tecnico.ulisboa.pt/downloadFile/1689244997259119/A%20Comparative%20Study%20of%20Subsea%20Pipelines%20Lateral%20Buckling%20due%20to%20Thermal%20Expansion%20in%20HTHP%20Environments.pdf",
+     "readiness": "READ_ONLINE_NOT_STORED"},
+    {"id": "SEC-KHAIR-2015", "role": "secondary transcription of the Hobbs constants (Table 1, modes 1-4)",
+     "citation": "Abdul Khair J. (2015). Buckling Criteria for Subsea Pipeline. Journal of Subsea and Offshore Science and Engineering, 2 (June 2015).",
+     "url": "https://isomase.org/JSOse/Vol.2%20Jun%202015/2-2.pdf",
+     "readiness": "READ_ONLINE_NOT_STORED",
+     "note": "Reproduces the same values without citing Hobbs."}
+  ],
+  "runner": "engineering/E1/run_case.py",
+  "verification_tolerance": {
+    "purpose": "cross-platform recomputation equivalence",
+    "rel": 1e-09, "abs": 1e-12,
+    "statement": "Recomputation-equivalence tolerance only. The default (rel 1e-9, abs 1e-12) is unchanged. Two path-scoped entries cover the round-off residual of the G1 identity check. Not an engineering acceptance or validation tolerance.",
+    "path_tolerances": [
+      {"path_prefix": ".steps[0].lame_minus_dnv_N", "rel": 1e-09, "abs": 1e-06,
+       "artifacts": ["engineering/E1/results/effective_force_reference_case.json"],
+       "rationale": "lame_minus_dnv_N is the difference of two routes that are mathematically identical (E1-C002), so its value is cancellation noise on forces of order 1e6 N (frozen -1.7e-10 N). abs 1e-6 N is 1e-12 of the forces compared. The engineering statement, lame_relative_difference (about 1e-16), stays under the default tolerance."},
+      {"path_prefix": ".steps[1].lame_minus_dnv_N", "rel": 1e-09, "abs": 1e-06,
+       "artifacts": ["engineering/E1/results/effective_force_reference_case.json"],
+       "rationale": "As for step 0. CI on 6 December 2026 (Linux, Python 3.10, NumPy 2.2.6) regenerated 1.86e-9 N against the frozen 9.3e-10 N: a 0.5 relative change of round-off noise that the default abs 1e-12 flags as material."}
+    ]
+  },
+  "source_contract": "engineering/E1/SOURCE.md",
+  "inputs": ["engineering/E1/reference_case.json"],
+  "result_files": [
+    "engineering/E1/results/hobbs_constants_comparison.json",
+    "engineering/E1/results/hobbs_constants_comparison.csv",
+    "engineering/E1/results/effective_force_reference_case.json",
+    "engineering/E1/results/hobbs_screening_reference_case.json",
+    "engineering/E1/results/summary.json"
+  ],
+  "verification_tests": [
+    "tests.test_e1_lateral_buckling"
+  ],
+  "tools": [
+    {"name": "hobbs_restrained_force_N", "module": "engineering/E1/hobbs_published.py", "function": "restrained_force_N",
+     "returns": "P0 [N] for mode and buckle length", "evidence": "Hobbs (1984) equations with the transcribed constants", "evidence_class": "PUBLISHED"},
+    {"name": "hobbs_minimum_restrained_force", "module": "engineering/E1/hobbs_published.py", "function": "minimum_restrained_force",
+     "returns": "(P0_min [N], L at minimum [m])", "evidence": "minimum of the published P0(L) curve, located numerically", "evidence_class": "PUBLISHED"},
+    {"name": "derive_mode_constants", "module": "engineering/E1/hobbs_derivation.py", "function": "derive_mode",
+     "returns": "k1..k5 and lobe geometry for one mode", "evidence": "independent solution of the governing beam-column equation", "evidence_class": "INDEPENDENT"},
+    {"name": "dnv_fully_restrained_N", "module": "engineering/E1/effective_force.py", "function": "dnv_fully_restrained_N",
+     "returns": "S0 [N]", "evidence": "DNV fully restrained effective axial force", "evidence_class": "PUBLISHED"},
+    {"name": "lame_fully_restrained_N", "module": "engineering/E1/effective_force.py", "function": "lame_fully_restrained_N",
+     "returns": "S0 [N]", "evidence": "Lamé thick-wall stresses integrated over the wall, zero change of axial strain", "evidence_class": "INDEPENDENT"},
+    {"name": "friction_limited_profile_N", "module": "engineering/E1/effective_force.py", "function": "friction_limited_profile_N",
+     "returns": "S(x) [N] along a straight pipe with free ends", "evidence": "axial equilibrium with rigid-plastic axial friction", "evidence_class": "INDEPENDENT"}
+  ],
+  "comparisons": [
+    {"id": "E1-C001", "target": "Hobbs constants k1..k5, modes 1-4 and infinite (24 values)", "reference": "HOBBS-1984 via secondary transcription",
+     "status": "COMPARED", "result": "engineering/E1/results/hobbs_constants_comparison.json",
+     "metrics": {"reproduced_within_printed_precision": 15, "compared_beyond_printed_precision": 9, "not_applicable": 1,
+                 "largest_relative_difference_percent": 0.71, "largest_at": "mode 4, k5"}},
+    {"id": "E1-C002", "target": "Fully restrained effective axial force, hydrotest and operation", "reference": "DNV-EFF-FORCE",
+     "status": "REPRODUCED", "result": "engineering/E1/results/effective_force_reference_case.json",
+     "metrics": {"max_relative_difference": 5e-16, "note": "The DNV form is exact for a thick wall under Lamé stresses, not a thin-wall approximation."}}
+  ],
+  "discrepancies": [
+    {"id": "E1-D001", "target": "Hobbs constants for modes 1, 3 and 4 versus the independent derivation",
+     "status": "OPEN",
+     "classification_hint": "OBSERVED_DIFFERENCE",
+     "proposed_taxonomy": {"category": "NUMERICAL_VALUE_CONFLICT", "loci": ["SOURCE_VS_INDEPENDENT"], "review": "PROPOSED (human review required)"},
+     "observation": "Nine of the 24 printed constants differ from the independently derived values by more than half a unit of their last printed digit: mode 1 k2 (-0.05%); mode 3 k1, k2, k4 (0.02%, 0.15%, -0.37%); mode 4 k1..k5 (-0.14%, -0.10%, 0.07%, 0.38%, 0.71%). Modes 2 and infinite agree to printed precision, as do all mode-1 values except k2.",
+     "engineering_interpretation": "The differences are small. Used in the published equations for the reference case they change the minimum sustaining force P0_min by at most 0.09% and change no screening result, but because modes 3 and 4 give P0_min within about 0.1% of each other, which of the two governs flips in three of nine friction combinations. The governing mode between 3 and 4 is therefore not meaningful at this precision. No cause is asserted: the printed values come from secondary documents, and the primary source has not been checked.",
+     "metrics": {"count_beyond_printed_precision": 9, "largest_relative_difference_percent": 0.7101, "largest_at": "mode 4 k5",
+                 "effect_on_reference_case_P0_min_percent": 0.0898},
+     "closure_requirements": ["Check the printed constants against Hobbs (1984) itself (owner holds or can obtain the paper).",
+                              "Keep the printed values unchanged; keep the derived values separately.",
+                              "Do not replace the published constants with derived ones in any PUBLISHED-class tool."]},
+    {"id": "E1-D002", "target": "Infinite-mode k3 entry in SEC-TECNICO-THESIS",
+     "status": "OPEN",
+     "classification_hint": "OBSERVED_DIFFERENCE",
+     "proposed_taxonomy": {"category": "NOTATION_OR_TYPOGRAPHY", "loci": ["WITHIN_SOURCE"], "review": "PROPOSED (human review required)"},
+     "observation": "The secondary table prints k3 = 4.705 x 10^-5 for the infinite mode, the same digits as its k2. The infinite-mode equation for P0 has no k3 term, and the independent derivation has no quantity that corresponds to it.",
+     "engineering_interpretation": "The entry is retained as printed and not used. Whether Hobbs (1984) prints it is unknown until the primary source is checked.",
+     "closure_requirements": ["Check against Hobbs (1984)."]}
+  ],
+  "limitations": [
+    "Phase 1 covers G1 (effective axial force) and G2 (Hobbs analytical screening) only; no FE model, no owner scripts, no project data.",
+    "Hobbs (1984) and the DNV standards are not in hand; PUBLISHED values are transcribed and remain CONDITIONAL until checked.",
+    "The reference case is synthetic: straight, level, constant friction, no imperfection, no route curvature, no sleepers.",
+    "The infinite-mode derivation closes the wavelength with v''' = 0 at the lobe junctions; that closure is a choice made here (it reproduces the printed infinite-mode constants).",
+    "Screening ratios are not design checks; verification is not engineering qualification."
+  ],
+  "next_gates": {
+    "G3": "Owner FE workflow (SOLVER_NEW) on the same straight reference pipe with an imperfection, compared with G2; needs access to the owner's script folder.",
+    "G4": "Independent open-source beam-on-friction model on the same case, so the comparison does not rest on one proprietary solver.",
+    "G5": "Project cases (rogue / sleeper) on a common step-and-location basis, in a private overlay outside the public repository."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "D_over_t": 10.75196850393701,
+  "case_id": "E1",
+  "external_pressure_term_check": {
+    "S0_if_external_pressure_also_changed_by_p_e_N": -5801012.804194957,
+    "S0_operation_N": -5863448.365390553,
+    "change_N": 62435.56119559612,
+    "expected_change_(1-2nu)*dp_e*A_e_N": 62435.561195595976,
+    "relative_error": 2.330709446621151e-15
+  },
+  "qualification": "NOT_GRANTED",
+  "reference_case": "engineering/E1/reference_case.json",
+  "routes": {
+    "S0_independent_lame_N": "INDEPENDENT (Lamé wall-stress integral, zero change of axial strain)",
+    "S0_published_dnv_N": "PUBLISHED (DNV form; source not in hand, see SOURCE.md)",
+    "S0_thin_wall_comparison_N": "comparison only (thin-wall hoop stress shortcut)"
+  },
+  "schema_version": "engiproof.e1.effective_force/0.1",
+  "section": {
+    "A_e": 0.058577830313551564,
+    "A_i": 0.038812248806079086,
+    "A_s": 0.01976558150747248,
+    "EA": 4091475372.0468035,
+    "EI": 31709164.2788524,
+    "I": 0.0001531843684968715,
+    "displaced_mass_kg_per_m": 84.04031330354022,
+    "dry_mass_kg_per_m": 226.33448135632784,
+    "submerged_weight_empty_N_per_m": 1395.9057885978466
+  },
+  "sign_convention": "tension positive; pressures and temperatures are changes from the as-laid state",
+  "steps": [
+    {
+      "S0_independent_lame_N": -388122.48806079105,
+      "S0_published_dnv_N": -388122.48806079087,
+      "S0_thin_wall_comparison_N": -247481.23894120986,
+      "id": "HYDROTEST",
+      "internal_pressure_change_Pa": 25000000.0,
+      "lame_minus_dnv_N": -1.7462298274040222e-10,
+      "lame_relative_difference": 4.499171991112542e-16,
+      "pressure_term_thin_wall_over_exact": 0.6376369485255061,
+      "short_pipeline_check": {
+        "BE": {
+          "friction_capacity_half_length_N": 1875481.286075432,
+          "max_available_compression_N": 388122.48806079087,
+          "mu_axial": 0.5,
+          "reaches_full_restraint": true
+        },
+        "LB": {
+          "friction_capacity_half_length_N": 1125288.771645259,
+          "max_available_compression_N": 388122.48806079087,
+          "mu_axial": 0.3,
+          "reaches_full_restraint": true
+        },
+        "UB": {
+          "friction_capacity_half_length_N": 3000770.0577206914,
+          "max_available_compression_N": 388122.48806079087,
+          "mu_axial": 0.8,
+          "reaches_full_restraint": true
+        }
+      },
+      "status": "REPRODUCED",
+      "submerged_weight_N_per_m": 1786.1726534051734,
+      "temperature_change_C": 0.0
+    },
+    {
+      "S0_independent_lame_N": -5863448.365390553,
+      "S0_published_dnv_N": -5863448.365390554,
+      "S0_thin_wall_comparison_N": -5750935.366094886,
+      "id": "OPERATION",
+      "internal_pressure_change_Pa": 20000000.0,
+      "lame_minus_dnv_N": 9.313225746154785e-10,
+      "lame_relative_difference": -1.5883529905587302e-16,
+      "pressure_term_thin_wall_over_exact": 0.6376369485255062,
+      "short_pipeline_check": {
+        "BE": {
+          "friction_capacity_half_length_N": 1465701.078027739,
+          "max_available_compression_N": 1465701.078027739,
+          "mu_axial": 0.5,
+          "reaches_full_restraint": false
+        },
+        "LB": {
+          "friction_capacity_half_length_N": 879420.6468166433,
+          "max_available_compression_N": 879420.6468166433,
+          "mu_axial": 0.3,
+          "reaches_full_restraint": false
+        },
+        "UB": {
+          "friction_capacity_half_length_N": 2345121.7248443826,
+          "max_available_compression_N": 2345121.7248443826,
+          "mu_axial": 0.8,
+          "reaches_full_restraint": false
+        }
+      },
+      "status": "REPRODUCED",
+      "submerged_weight_N_per_m": 1395.9057885978466,
+      "temperature_change_C": 116.0
+    }
+  ]
+}
