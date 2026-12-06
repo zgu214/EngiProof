@@ -6,7 +6,7 @@
       "BE/BE",
       "BE/UB"
     ],
-    "max_abs_change_of_P0_min_percent": 0.08984613512129966,
+    "max_abs_change_of_P0_min_percent": 0.08984613512131215,
     "note": "Published equations evaluated with the independently derived constants instead of the printed ones.",
     "screening_result_changes": []
   },
@@ -36,128 +36,128 @@
   },
   "rows": [
     {
-      "P0_min_governing_N": 803962.8424198953,
+      "P0_min_governing_N": 803962.8424198952,
       "available_compression_N": 879420.6468166433,
-      "available_over_P0_min": 1.0938573282437072,
+      "available_over_P0_min": 1.0938573282437074,
       "axial": "LB",
       "governing_mode": "3",
       "lateral": "LB",
       "modes": {
         "1": {
-          "L_at_min_m": 68.89359756673872,
-          "P0_min_N": 838019.2511283883,
+          "L_at_min_m": 68.89359743913107,
+          "P0_min_N": 838019.2511283882,
           "P0_min_with_derived_constants_N": 837965.3798995209,
-          "P_in_buckle_N": 539539.665777435,
-          "amplitude_at_min_m": 1.1935286877409732,
-          "derived_minus_published_percent": -0.00642839991979969,
-          "moment_at_min_Nm": 229836.0428783579
+          "P_in_buckle_N": 539539.6677761514,
+          "amplitude_at_min_m": 1.1935286788981547,
+          "derived_minus_published_percent": -0.006428399919785799,
+          "moment_at_min_Nm": 229836.04202693372
         },
         "2": {
-          "L_at_min_m": 48.732919477154184,
-          "P0_min_N": 814701.4511364554,
-          "P0_min_with_derived_constants_N": 814704.0474246877,
-          "P_in_buckle_N": 527108.0796152297,
-          "amplitude_at_min_m": 0.6867729907138977,
-          "derived_minus_published_percent": 0.00031867971127675726,
-          "moment_at_min_Nm": 180343.2398181563
+          "L_at_min_m": 48.732919332954935,
+          "P0_min_N": 814701.4511364555,
+          "P0_min_with_derived_constants_N": 814704.0474246875,
+          "P_in_buckle_N": 527108.0827346238,
+          "amplitude_at_min_m": 0.6867729825853349,
+          "derived_minus_published_percent": 0.00031867971124817856,
+          "moment_at_min_Nm": 180343.2387508958
         },
         "3": {
-          "L_at_min_m": 45.4898010468992,
-          "P0_min_N": 803962.8424198953,
-          "P0_min_with_derived_constants_N": 804224.2610049975,
-          "P_in_buckle_N": 521916.90597698913,
-          "amplitude_at_min_m": 0.9726960751724854,
+          "L_at_min_m": 45.489800698870056,
+          "P0_min_N": 803962.8424198952,
+          "P0_min_with_derived_constants_N": 804224.2610049974,
+          "P_in_buckle_N": 521916.91396305605,
+          "amplitude_at_min_m": 0.9726960454052342,
           "derived_minus_published_percent": 0.03251625215853646,
-          "moment_at_min_Nm": 207111.0825567505
+          "moment_at_min_Nm": 207111.079387658
         },
         "4": {
-          "L_at_min_m": 41.323271037555315,
-          "P0_min_N": 804799.0663225587,
-          "P0_min_with_derived_constants_N": 804103.7256712465,
-          "P_in_buckle_N": 523654.1150989831,
-          "amplitude_at_min_m": 0.6719961197281328,
-          "derived_minus_published_percent": -0.08639928653116206,
-          "moment_at_min_Nm": 176748.8704881334
+          "L_at_min_m": 41.32327083475171,
+          "P0_min_N": 804799.0663225586,
+          "P0_min_with_derived_constants_N": 804103.7256712463,
+          "P_in_buckle_N": 523654.1202388929,
+          "amplitude_at_min_m": 0.6719961065362213,
+          "derived_minus_published_percent": -0.08639928653117654,
+          "moment_at_min_Nm": 176748.86875326064
         },
         "inf": {
-          "L_at_min_m": 38.13621930039551,
+          "L_at_min_m": 38.13621913840883,
           "P0_min_N": 1147646.1401597965,
           "P0_min_with_derived_constants_N": 1147646.0338320748,
-          "P_in_buckle_N": 860734.5978077679,
-          "amplitude_at_min_m": 0.20715865035736789,
+          "P_in_buckle_N": 860734.6051198477,
+          "amplitude_at_min_m": 0.2071586468376754,
           "derived_minus_published_percent": -9.264852457173633e-06,
-          "moment_at_min_Nm": 51424.08472615705
+          "moment_at_min_Nm": 51424.084289301136
         }
       },
       "mu_axial": 0.3,
       "mu_lateral": 0.5,
       "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
       "with_derived_constants": {
-        "P0_min_governing_N": 804103.7256712465,
-        "available_over_P0_min": 1.0936656786194145,
+        "P0_min_governing_N": 804103.7256712463,
+        "available_over_P0_min": 1.0936656786194148,
         "governing_mode": "4"
       }
     },
     {
-      "P0_min_governing_N": 912926.4929780597,
+      "P0_min_governing_N": 912926.4929780593,
       "available_compression_N": 879420.6468166433,
-      "available_over_P0_min": 0.9632984184168905,
+      "available_over_P0_min": 0.9632984184168908,
       "axial": "LB",
       "governing_mode": "3",
       "lateral": "BE",
       "modes": {
         "1": {
-          "L_at_min_m": 64.77735005433848,
+          "L_at_min_m": 64.77734974414099,
           "P0_min_N": 949707.9168562791,
-          "P0_min_with_derived_constants_N": 949647.1509346036,
-          "P_in_buckle_N": 610287.8880054394,
-          "amplitude_at_min_m": 1.3059848930446663,
-          "derived_minus_published_percent": -0.006398380027896462,
-          "moment_at_min_Nm": 284468.90373142884
+          "P0_min_with_derived_constants_N": 949647.1509346038,
+          "P_in_buckle_N": 610287.8938503767,
+          "amplitude_at_min_m": 1.3059848680289323,
+          "derived_minus_published_percent": -0.006398380027884203,
+          "moment_at_min_Nm": 284468.90100697224
         },
         "2": {
-          "L_at_min_m": 45.81174876284213,
+          "L_at_min_m": 45.811748850010844,
           "P0_min_N": 924368.8268012835,
           "P0_min_with_derived_constants_N": 924371.7564292664,
-          "P_in_buckle_N": 596473.0033054012,
-          "amplitude_at_min_m": 0.750860062047664,
+          "P_in_buckle_N": 596473.0010355125,
+          "amplitude_at_min_m": 0.7508600677624868,
           "derived_minus_published_percent": 0.00031693279759739717,
-          "moment_at_min_Nm": 223119.11788043025
+          "moment_at_min_Nm": 223119.118729514
         },
         "3": {
-          "L_at_min_m": 42.7565364952582,
-          "P0_min_N": 912926.4929780597,
-          "P0_min_with_derived_constants_N": 913220.9324520313,
-          "P_in_buckle_N": 590778.1220744082,
-          "amplitude_at_min_m": 1.062818537766355,
-          "derived_minus_published_percent": 0.03225226524110571,
-          "moment_at_min_Nm": 256158.24267630768
+          "L_at_min_m": 42.75653615252833,
+          "P0_min_N": 912926.4929780593,
+          "P0_min_with_derived_constants_N": 913220.9324520312,
+          "P_in_buckle_N": 590778.1315455829,
+          "amplitude_at_min_m": 1.0628185036887903,
+          "derived_minus_published_percent": 0.03225226524113123,
+          "moment_at_min_Nm": 256158.2385696569
         },
         "4": {
-          "L_at_min_m": 38.8361736430236,
-          "P0_min_N": 914381.5652381832,
-          "P0_min_with_derived_constants_N": 913597.051430924,
-          "P_in_buckle_N": 592872.1307481331,
-          "amplitude_at_min_m": 0.7339420503442502,
-          "derived_minus_published_percent": -0.08579720294939593,
-          "moment_at_min_Nm": 218558.73467147216
+          "L_at_min_m": 38.836173331807984,
+          "P0_min_N": 914381.565238183,
+          "P0_min_with_derived_constants_N": 913597.0514309236,
+          "P_in_buckle_N": 592872.140250154,
+          "amplitude_at_min_m": 0.7339420268183254,
+          "derived_minus_published_percent": -0.08579720294940868,
+          "moment_at_min_Nm": 218558.73116860955
         },
         "inf": {
-          "L_at_min_m": 35.059492771108424,
-          "P0_min_N": 1357913.2255903366,
-          "P0_min_with_derived_constants_N": 1357913.0997816797,
-          "P_in_buckle_N": 1018434.9049952324,
-          "amplitude_at_min_m": 0.20715865261347716,
-          "derived_minus_published_percent": -9.264852462090561e-06,
-          "moment_at_min_Nm": 60845.797933891525
+          "L_at_min_m": 35.059492526734516,
+          "P0_min_N": 1357913.225590336,
+          "P0_min_with_derived_constants_N": 1357913.099781679,
+          "P_in_buckle_N": 1018434.919192752,
+          "amplitude_at_min_m": 0.20715864683767554,
+          "derived_minus_published_percent": -9.264852462090566e-06,
+          "moment_at_min_Nm": 60845.79708566902
         }
       },
       "mu_axial": 0.3,
       "mu_lateral": 0.7,
       "screening_result": "BELOW_HOBBS_MINIMUM",
       "with_derived_constants": {
-        "P0_min_governing_N": 913220.9324520313,
-        "available_over_P0_min": 0.9629878330267431,
+        "P0_min_governing_N": 913220.9324520312,
+        "available_over_P0_min": 0.9629878330267432,
         "governing_mode": "3"
       }
     },
@@ -170,57 +170,57 @@
       "lateral": "UB",
       "modes": {
         "1": {
-          "L_at_min_m": 60.6871569035243,
-          "P0_min_N": 1083863.7504872316,
-          "P0_min_with_derived_constants_N": 1083794.6890011474,
-          "P_in_buckle_N": 695324.4842485434,
-          "amplitude_at_min_m": 1.437257456169292,
-          "derived_minus_published_percent": -0.006371786680124844,
-          "moment_at_min_Nm": 356684.2950804869
+          "L_at_min_m": 60.68715689387483,
+          "P0_min_N": 1083863.7504872314,
+          "P0_min_with_derived_constants_N": 1083794.6890011472,
+          "P_in_buckle_N": 695324.4844696614,
+          "amplitude_at_min_m": 1.4372574552551762,
+          "derived_minus_published_percent": -0.006371786680124846,
+          "moment_at_min_Nm": 356684.2949670588
         },
         "2": {
-          "L_at_min_m": 42.91146878961432,
-          "P0_min_N": 1056047.3729789874,
-          "P0_min_with_derived_constants_N": 1056050.7035210382,
-          "P_in_buckle_N": 679826.0039995019,
-          "amplitude_at_min_m": 0.8257469981533702,
-          "derived_minus_published_percent": 0.00031537809155025083,
-          "moment_at_min_Nm": 279660.9080937917
+          "L_at_min_m": 42.91146856800978,
+          "P0_min_N": 1056047.3729789872,
+          "P0_min_with_derived_constants_N": 1056050.703521038,
+          "P_in_buckle_N": 679826.0110210526,
+          "amplitude_at_min_m": 0.8257469810959926,
+          "derived_minus_published_percent": 0.00031537809155025094,
+          "moment_at_min_Nm": 279660.90520532726
         },
         "3": {
-          "L_at_min_m": 40.044485204265385,
+          "L_at_min_m": 40.04448506413196,
           "P0_min_N": 1043731.1501794525,
-          "P0_min_with_derived_constants_N": 1044065.3165322449,
-          "P_in_buckle_N": 673509.9402032632,
-          "amplitude_at_min_m": 1.168212554507799,
-          "derived_minus_published_percent": 0.03201651620103086,
-          "moment_at_min_Nm": 320989.39881701325
+          "P0_min_with_derived_constants_N": 1044065.3165322447,
+          "P_in_buckle_N": 673509.9449170835,
+          "amplitude_at_min_m": 1.1682125381554227,
+          "derived_minus_published_percent": 0.03201651620100856,
+          "moment_at_min_Nm": 320989.3965704446
         },
         "4": {
-          "L_at_min_m": 36.3694603898109,
-          "P0_min_N": 1045911.7323299443,
-          "P0_min_with_derived_constants_N": 1045020.0069513062,
-          "P_in_buckle_N": 676021.0033399636,
-          "amplitude_at_min_m": 0.8064276758929048,
-          "derived_minus_published_percent": -0.08525818681195485,
-          "moment_at_min_Nm": 273823.6620250783
+          "L_at_min_m": 36.36946010927913,
+          "P0_min_N": 1045911.7323299439,
+          "P0_min_with_derived_constants_N": 1045020.0069513058,
+          "P_in_buckle_N": 676021.0137687885,
+          "amplitude_at_min_m": 0.8064276510117464,
+          "derived_minus_published_percent": -0.08525818681196601,
+          "moment_at_min_Nm": 273823.6578008619
         },
         "inf": {
-          "L_at_min_m": 32.068610148391116,
-          "P0_min_N": 1623016.7362191186,
-          "P0_min_with_derived_constants_N": 1623016.5858490125,
-          "P_in_buckle_N": 1217262.5382281835,
-          "amplitude_at_min_m": 0.20715865158109767,
-          "derived_minus_published_percent": -9.264852465497624e-06,
-          "moment_at_min_Nm": 72724.63826715433
+          "L_at_min_m": 32.068609964818094,
+          "P0_min_N": 1623016.736219118,
+          "P0_min_with_derived_constants_N": 1623016.5858490122,
+          "P_in_buckle_N": 1217262.5521643385,
+          "amplitude_at_min_m": 0.2071586468376755,
+          "derived_minus_published_percent": -9.264852436806531e-06,
+          "moment_at_min_Nm": 72724.6374345469
         }
       },
       "mu_axial": 0.3,
       "mu_lateral": 1.0,
       "screening_result": "BELOW_HOBBS_MINIMUM",
       "with_derived_constants": {
-        "P0_min_governing_N": 1044065.3165322449,
-        "available_over_P0_min": 0.8423042437014843,
+        "P0_min_governing_N": 1044065.3165322447,
+        "available_over_P0_min": 0.8423042437014845,
         "governing_mode": "3"
       }
     },
@@ -233,49 +233,49 @@
       "lateral": "LB",
       "modes": {
         "1": {
-          "L_at_min_m": 65.84494242189297,
-          "P0_min_N": 912856.7539837422,
-          "P0_min_with_derived_constants_N": 912797.3502562508,
-          "P_in_buckle_N": 590658.2329391681,
-          "amplitude_at_min_m": 0.9958801952147001,
-          "derived_minus_published_percent": -0.006507453358059309,
-          "moment_at_min_Nm": 209944.86293898616
+          "L_at_min_m": 65.84494203503505,
+          "P0_min_N": 912856.7539837421,
+          "P0_min_with_derived_constants_N": 912797.3502562507,
+          "P_in_buckle_N": 590658.2398797412,
+          "amplitude_at_min_m": 0.9958801718103734,
+          "derived_minus_published_percent": -0.0065074533580593095,
+          "moment_at_min_Nm": 209944.8604720136
         },
         "2": {
-          "L_at_min_m": 46.60337613094285,
-          "P0_min_N": 884725.284853703,
-          "P0_min_with_derived_constants_N": 884728.1446081627,
-          "P_in_buckle_N": 576381.1551469028,
-          "amplitude_at_min_m": 0.5743716652679459,
-          "derived_minus_published_percent": 0.0003232364338013128,
-          "moment_at_min_Nm": 164926.24362069758
+          "L_at_min_m": 46.60337619113868,
+          "P0_min_N": 884725.2848537031,
+          "P0_min_with_derived_constants_N": 884728.1446081626,
+          "P_in_buckle_N": 576381.1536579231,
+          "amplitude_at_min_m": 0.5743716682355231,
+          "derived_minus_published_percent": 0.00032323643377499603,
+          "moment_at_min_Nm": 164926.24404675566
         },
         "3": {
-          "L_at_min_m": 43.520615078217034,
-          "P0_min_N": 871220.9139070131,
-          "P0_min_with_derived_constants_N": 871510.1591102593,
-          "P_in_buckle_N": 570215.9883208399,
-          "amplitude_at_min_m": 0.8148939854181657,
-          "derived_minus_published_percent": 0.03319998391096948,
-          "moment_at_min_Nm": 189568.1243871804
+          "L_at_min_m": 43.52061493038737,
+          "P0_min_N": 871220.9139070129,
+          "P0_min_with_derived_constants_N": 871510.159110259,
+          "P_in_buckle_N": 570215.9921946289,
+          "amplitude_at_min_m": 0.8148939743461249,
+          "derived_minus_published_percent": 0.0331999839109695,
+          "moment_at_min_Nm": 189568.12309934048
         },
         "4": {
-          "L_at_min_m": 39.54650345106039,
+          "L_at_min_m": 39.546503305785805,
           "P0_min_N": 870882.0214358668,
           "P0_min_with_derived_constants_N": 870116.0745108717,
-          "P_in_buckle_N": 571765.2048187176,
-          "amplitude_at_min_m": 0.5636640824721255,
+          "P_in_buckle_N": 571765.2090194911,
+          "amplitude_at_min_m": 0.5636640741896168,
           "derived_minus_published_percent": -0.08795071044552169,
-          "moment_at_min_Nm": 161876.36566578687
+          "moment_at_min_Nm": 161876.36447647712
         },
         "inf": {
-          "L_at_min_m": 38.13621930039551,
+          "L_at_min_m": 38.13621913840883,
           "P0_min_N": 1147646.1401597965,
           "P0_min_with_derived_constants_N": 1147646.0338320748,
-          "P_in_buckle_N": 860734.5978077679,
-          "amplitude_at_min_m": 0.20715865035736789,
+          "P_in_buckle_N": 860734.6051198477,
+          "amplitude_at_min_m": 0.2071586468376754,
           "derived_minus_published_percent": -9.264852457173633e-06,
-          "moment_at_min_Nm": 51424.08472615705
+          "moment_at_min_Nm": 51424.084289301136
         }
       },
       "mu_axial": 0.5,
@@ -296,120 +296,120 @@
       "lateral": "BE",
       "modes": {
         "1": {
-          "L_at_min_m": 61.89783261652941,
-          "P0_min_N": 1035755.4750985478,
-          "P0_min_with_derived_constants_N": 1035688.5134072474,
-          "P_in_buckle_N": 668390.4280252904,
-          "amplitude_at_min_m": 1.088797741911856,
-          "derived_minus_published_percent": -0.0064650096388835,
-          "moment_at_min_Nm": 259740.2942684084
+          "L_at_min_m": 61.89783214164706,
+          "P0_min_N": 1035755.4750985475,
+          "P0_min_with_derived_constants_N": 1035688.5134072475,
+          "P_in_buckle_N": 668390.4382811204,
+          "amplitude_at_min_m": 1.0887977084986777,
+          "derived_minus_published_percent": -0.006465009638849782,
+          "moment_at_min_Nm": 259740.29028293502
         },
         "2": {
-          "L_at_min_m": 43.79582744745733,
+          "L_at_min_m": 43.79582742193179,
           "P0_min_N": 1005496.6390430809,
           "P0_min_with_derived_constants_N": 1005499.8646560678,
-          "P_in_buckle_N": 652648.0739439868,
-          "amplitude_at_min_m": 0.6271659442833292,
+          "P_in_buckle_N": 652648.074704753,
+          "amplitude_at_min_m": 0.6271659428212039,
           "derived_minus_published_percent": 0.0003207979879494227,
-          "moment_at_min_Nm": 203914.69101066247
+          "moment_at_min_Nm": 203914.69077296715
         },
         "3": {
-          "L_at_min_m": 40.889166782061366,
+          "L_at_min_m": 40.88916686283153,
           "P0_min_N": 991267.6424576791,
           "P0_min_with_derived_constants_N": 991593.1252089511,
-          "P_in_buckle_N": 645970.846217756,
-          "amplitude_at_min_m": 0.8889597402086833,
+          "P_in_buckle_N": 645970.843665727,
+          "amplitude_at_min_m": 0.8889597472326879,
           "derived_minus_published_percent": 0.03283500210547994,
-          "moment_at_min_Nm": 234271.6957711982
+          "moment_at_min_Nm": 234271.69669673248
         },
         "4": {
-          "L_at_min_m": 37.14912270387708,
-          "P0_min_N": 991637.3404445307,
-          "P0_min_with_derived_constants_N": 990773.385956547,
-          "P_in_buckle_N": 647942.9667275159,
-          "amplitude_at_min_m": 0.6144835801205878,
-          "derived_minus_published_percent": -0.08712403746277105,
-          "moment_at_min_Nm": 199982.69812655234
+          "L_at_min_m": 37.14912242547895,
+          "P0_min_N": 991637.3404445305,
+          "P0_min_with_derived_constants_N": 990773.3859565468,
+          "P_in_buckle_N": 647942.9764389761,
+          "amplitude_at_min_m": 0.6144835617006558,
+          "derived_minus_published_percent": -0.08712403746277107,
+          "moment_at_min_Nm": 199982.6951291836
         },
         "inf": {
-          "L_at_min_m": 35.059492771108424,
-          "P0_min_N": 1357913.2255903366,
-          "P0_min_with_derived_constants_N": 1357913.0997816797,
-          "P_in_buckle_N": 1018434.9049952324,
-          "amplitude_at_min_m": 0.20715865261347716,
-          "derived_minus_published_percent": -9.264852462090561e-06,
-          "moment_at_min_Nm": 60845.797933891525
+          "L_at_min_m": 35.059492526734516,
+          "P0_min_N": 1357913.225590336,
+          "P0_min_with_derived_constants_N": 1357913.099781679,
+          "P_in_buckle_N": 1018434.919192752,
+          "amplitude_at_min_m": 0.20715864683767554,
+          "derived_minus_published_percent": -9.264852462090566e-06,
+          "moment_at_min_Nm": 60845.79708566902
         }
       },
       "mu_axial": 0.5,
       "mu_lateral": 0.7,
       "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
       "with_derived_constants": {
-        "P0_min_governing_N": 990773.385956547,
-        "available_over_P0_min": 1.4793504738852776,
+        "P0_min_governing_N": 990773.3859565468,
+        "available_over_P0_min": 1.479350473885278,
         "governing_mode": "4"
       }
     },
     {
-      "P0_min_governing_N": 1135318.6703116933,
+      "P0_min_governing_N": 1135318.670311693,
       "available_compression_N": 1465701.078027739,
-      "available_over_P0_min": 1.291004117483016,
+      "available_over_P0_min": 1.2910041174830165,
       "axial": "BE",
       "governing_mode": "3",
       "lateral": "UB",
       "modes": {
         "1": {
-          "L_at_min_m": 57.979000861279886,
+          "L_at_min_m": 57.97900099856331,
           "P0_min_N": 1183320.2383605305,
-          "P0_min_with_derived_constants_N": 1183244.1836113152,
-          "P_in_buckle_N": 761797.6915283646,
-          "amplitude_at_min_m": 1.1973753423531035,
-          "derived_minus_published_percent": -0.006427233030394806,
-          "moment_at_min_Nm": 325560.6131055865
+          "P0_min_with_derived_constants_N": 1183244.183611315,
+          "P_in_buckle_N": 761797.687920776,
+          "amplitude_at_min_m": 1.1973753536937464,
+          "derived_minus_published_percent": -0.006427233030414482,
+          "moment_at_min_Nm": 325560.61464731966
         },
         "2": {
-          "L_at_min_m": 41.01198095150272,
-          "P0_min_N": 1150446.9994898434,
-          "P0_min_with_derived_constants_N": 1150450.6649517196,
-          "P_in_buckle_N": 744257.1897028134,
-          "amplitude_at_min_m": 0.688963908026771,
-          "derived_minus_published_percent": 0.0003186119723744081,
-          "moment_at_min_Nm": 255450.34734590983
+          "L_at_min_m": 41.01198062462072,
+          "P0_min_N": 1150446.9994898431,
+          "P0_min_with_derived_constants_N": 1150450.6649517193,
+          "P_in_buckle_N": 744257.2015668725,
+          "amplitude_at_min_m": 0.6889638860614922,
+          "derived_minus_published_percent": 0.00031861197237440815,
+          "moment_at_min_Nm": 255450.34327382557
         },
         "3": {
-          "L_at_min_m": 38.2824514609233,
-          "P0_min_N": 1135318.6703116933,
-          "P0_min_with_derived_constants_N": 1135687.7173866879,
-          "P_in_buckle_N": 736936.3152832647,
-          "amplitude_at_min_m": 0.9757756396073288,
-          "derived_minus_published_percent": 0.032506034177454235,
-          "moment_at_min_Nm": 293362.5963595358
+          "L_at_min_m": 38.28245117723826,
+          "P0_min_N": 1135318.670311693,
+          "P0_min_with_derived_constants_N": 1135687.717386688,
+          "P_in_buckle_N": 736936.3262051258,
+          "amplitude_at_min_m": 0.9757756106841082,
+          "derived_minus_published_percent": 0.03250603417749526,
+          "moment_at_min_Nm": 293362.5920117171
         },
         "4": {
-          "L_at_min_m": 34.77591317817431,
-          "P0_min_N": 1136523.8573873767,
-          "P0_min_with_derived_constants_N": 1135542.1733982363,
-          "P_in_buckle_N": 739395.5261513481,
-          "amplitude_at_min_m": 0.6741121667239061,
-          "derived_minus_published_percent": -0.08637601250158687,
-          "moment_at_min_Nm": 250353.89070304699
+          "L_at_min_m": 34.775912914236514,
+          "P0_min_N": 1136523.8573873763,
+          "P0_min_with_derived_constants_N": 1135542.173398236,
+          "P_in_buckle_N": 739395.537374888,
+          "amplitude_at_min_m": 0.6741121462587439,
+          "derived_minus_published_percent": -0.08637601250156643,
+          "moment_at_min_Nm": 250353.88690283892
         },
         "inf": {
-          "L_at_min_m": 32.068610148391116,
-          "P0_min_N": 1623016.7362191186,
-          "P0_min_with_derived_constants_N": 1623016.5858490125,
-          "P_in_buckle_N": 1217262.5382281835,
-          "amplitude_at_min_m": 0.20715865158109767,
-          "derived_minus_published_percent": -9.264852465497624e-06,
-          "moment_at_min_Nm": 72724.63826715433
+          "L_at_min_m": 32.068609964818094,
+          "P0_min_N": 1623016.736219118,
+          "P0_min_with_derived_constants_N": 1623016.5858490122,
+          "P_in_buckle_N": 1217262.5521643385,
+          "amplitude_at_min_m": 0.2071586468376755,
+          "derived_minus_published_percent": -9.264852436806531e-06,
+          "moment_at_min_Nm": 72724.6374345469
         }
       },
       "mu_axial": 0.5,
       "mu_lateral": 1.0,
       "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
       "with_derived_constants": {
-        "P0_min_governing_N": 1135542.1733982363,
-        "available_over_P0_min": 1.2907500155995664,
+        "P0_min_governing_N": 1135542.173398236,
+        "available_over_P0_min": 1.2907500155995666,
         "governing_mode": "4"
       }
     },
@@ -422,56 +422,56 @@
       "lateral": "LB",
       "modes": {
         "1": {
-          "L_at_min_m": 63.19162563662594,
-          "P0_min_N": 984903.3017851362,
-          "P0_min_with_derived_constants_N": 984838.220232591,
-          "P_in_buckle_N": 641301.1967301292,
-          "amplitude_at_min_m": 0.8448031385328317,
-          "derived_minus_published_percent": -0.006607912921728513,
-          "moment_at_min_Nm": 193365.7108243027
+          "L_at_min_m": 63.19162564587826,
+          "P0_min_N": 984903.3017851361,
+          "P0_min_with_derived_constants_N": 984838.2202325906,
+          "P_in_buckle_N": 641301.1965423345,
+          "amplitude_at_min_m": 0.8448031390276054,
+          "derived_minus_published_percent": -0.006607912921763974,
+          "moment_at_min_Nm": 193365.7108809267
         },
         "2": {
-          "L_at_min_m": 44.761638356438496,
+          "L_at_min_m": 44.761638218588175,
           "P0_min_N": 950850.9531536142,
-          "P0_min_with_derived_constants_N": 950854.0807738855,
-          "P_in_buckle_N": 624787.8630818614,
-          "amplitude_at_min_m": 0.4888182190691705,
-          "derived_minus_published_percent": 0.0003289285519373478,
-          "moment_at_min_Nm": 152148.2481161484
+          "P0_min_with_derived_constants_N": 950854.0807738852,
+          "P_in_buckle_N": 624787.8669301212,
+          "amplitude_at_min_m": 0.4888182130476082,
+          "derived_minus_published_percent": 0.00032892855191286126,
+          "moment_at_min_Nm": 152148.24717902072
         },
         "3": {
-          "L_at_min_m": 41.82597351047093,
-          "P0_min_N": 933884.7702222097,
-          "P0_min_with_derived_constants_N": 934202.6940945473,
-          "P_in_buckle_N": 617358.3456814808,
-          "amplitude_at_min_m": 0.6951927689096302,
-          "derived_minus_published_percent": 0.034043158478953776,
-          "moment_at_min_Nm": 175092.43400968664
+          "L_at_min_m": 41.825973356623535,
+          "P0_min_N": 933884.7702222095,
+          "P0_min_with_derived_constants_N": 934202.694094547,
+          "P_in_buckle_N": 617358.3502231071,
+          "amplitude_at_min_m": 0.695192758681192,
+          "derived_minus_published_percent": 0.034043158478941314,
+          "moment_at_min_Nm": 175092.43272161073
         },
         "4": {
-          "L_at_min_m": 38.02301794417613,
+          "L_at_min_m": 38.02301769433586,
           "P0_min_N": 931885.8238878865,
-          "P0_min_with_derived_constants_N": 931048.5604913799,
-          "P_in_buckle_N": 618501.4687758061,
-          "amplitude_at_min_m": 0.48169743778614893,
-          "derived_minus_published_percent": -0.08984613512129966,
-          "moment_at_min_Nm": 149644.38735028714
+          "P0_min_with_derived_constants_N": 931048.5604913798,
+          "P_in_buckle_N": 618501.4769038603,
+          "amplitude_at_min_m": 0.4816974251256687,
+          "derived_minus_published_percent": -0.08984613512131215,
+          "moment_at_min_Nm": 149644.3853837313
         },
         "inf": {
-          "L_at_min_m": 38.13621930039551,
+          "L_at_min_m": 38.13621913840883,
           "P0_min_N": 1147646.1401597965,
           "P0_min_with_derived_constants_N": 1147646.0338320748,
-          "P_in_buckle_N": 860734.5978077679,
-          "amplitude_at_min_m": 0.20715865035736789,
+          "P_in_buckle_N": 860734.6051198477,
+          "amplitude_at_min_m": 0.2071586468376754,
           "derived_minus_published_percent": -9.264852457173633e-06,
-          "moment_at_min_Nm": 51424.08472615705
+          "moment_at_min_Nm": 51424.084289301136
         }
       },
       "mu_axial": 0.8,
       "mu_lateral": 0.5,
       "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
       "with_derived_constants": {
-        "P0_min_governing_N": 931048.5604913799,
+        "P0_min_governing_N": 931048.5604913798,
         "available_over_P0_min": 2.5187963596729013,
         "governing_mode": "4"
       }
@@ -485,49 +485,49 @@
       "lateral": "BE",
       "modes": {
         "1": {
-          "L_at_min_m": 59.38629644251468,
-          "P0_min_N": 1119203.827304833,
+          "L_at_min_m": 59.386295848866894,
+          "P0_min_N": 1119203.8273048326,
           "P0_min_with_derived_constants_N": 1119130.5172119066,
-          "P_in_buckle_N": 726120.3738164818,
-          "amplitude_at_min_m": 0.9225510551515439,
-          "derived_minus_published_percent": -0.006550200342240599,
-          "moment_at_min_Nm": 239089.73322011993
+          "P_in_buckle_N": 726120.3883336274,
+          "amplitude_at_min_m": 0.9225510182628734,
+          "derived_minus_published_percent": -0.006550200342198995,
+          "moment_at_min_Nm": 239089.72844005792
         },
         "2": {
-          "L_at_min_m": 42.046155664888744,
-          "P0_min_N": 1082916.9141170809,
+          "L_at_min_m": 42.0461553260798,
+          "P0_min_N": 1082916.9141170806,
           "P0_min_with_derived_constants_N": 1082920.4408802907,
-          "P_in_buckle_N": 708095.6803486958,
-          "amplitude_at_min_m": 0.5327907779081514,
-          "derived_minus_published_percent": 0.0003256725575032419,
-          "moment_at_min_Nm": 187947.10097857917
+          "P_in_buckle_N": 708095.6917604004,
+          "amplitude_at_min_m": 0.5327907607351874,
+          "derived_minus_published_percent": 0.0003256725575247423,
+          "moment_at_min_Nm": 187947.09794961457
         },
         "3": {
-          "L_at_min_m": 39.27462466105945,
-          "P0_min_N": 1065188.5033641865,
-          "P0_min_with_derived_constants_N": 1065546.0063427105,
-          "P_in_buckle_N": 700172.9895741271,
-          "amplitude_at_min_m": 0.7566538089410284,
-          "derived_minus_published_percent": 0.03356241429520297,
-          "moment_at_min_Nm": 216136.13751972368
+          "L_at_min_m": 39.27462443022611,
+          "P0_min_N": 1065188.5033641863,
+          "P0_min_with_derived_constants_N": 1065546.0063427102,
+          "P_in_buckle_N": 700172.997804544,
+          "amplitude_at_min_m": 0.7566537911523494,
+          "derived_minus_published_percent": 0.03356241429520298,
+          "moment_at_min_Nm": 216136.13497907936
         },
         "4": {
-          "L_at_min_m": 35.69458110594675,
+          "L_at_min_m": 35.69458106349413,
           "P0_min_N": 1063970.5837633284,
           "P0_min_with_derived_constants_N": 1063026.1183786395,
-          "P_in_buckle_N": 701825.7929018566,
-          "amplitude_at_min_m": 0.5237513947986384,
+          "P_in_buckle_N": 701825.7945712612,
+          "amplitude_at_min_m": 0.5237513923069861,
           "derived_minus_published_percent": -0.0887679978283136,
-          "moment_at_min_Nm": 184628.98347255765
+          "moment_at_min_Nm": 184628.98303338818
         },
         "inf": {
-          "L_at_min_m": 35.059492771108424,
-          "P0_min_N": 1357913.2255903366,
-          "P0_min_with_derived_constants_N": 1357913.0997816797,
-          "P_in_buckle_N": 1018434.9049952324,
-          "amplitude_at_min_m": 0.20715865261347716,
-          "derived_minus_published_percent": -9.264852462090561e-06,
-          "moment_at_min_Nm": 60845.797933891525
+          "L_at_min_m": 35.059492526734516,
+          "P0_min_N": 1357913.225590336,
+          "P0_min_with_derived_constants_N": 1357913.099781679,
+          "P_in_buckle_N": 1018434.919192752,
+          "amplitude_at_min_m": 0.20715864683767554,
+          "derived_minus_published_percent": -9.264852462090566e-06,
+          "moment_at_min_Nm": 60845.79708566902
         }
       },
       "mu_axial": 0.8,
@@ -540,65 +540,65 @@
       }
     },
     {
-      "P0_min_governing_N": 1222432.623837625,
+      "P0_min_governing_N": 1222432.6238376247,
       "available_compression_N": 2345121.7248443826,
-      "available_over_P0_min": 1.9184057093324793,
+      "available_over_P0_min": 1.9184057093324796,
       "axial": "UB",
       "governing_mode": "4",
       "lateral": "UB",
       "modes": {
         "1": {
-          "L_at_min_m": 55.61268826566668,
+          "L_at_min_m": 55.612688114536766,
           "P0_min_N": 1280396.4515806597,
           "P0_min_with_derived_constants_N": 1280313.2451058957,
-          "P_in_buckle_N": 828005.7034809359,
-          "amplitude_at_min_m": 1.013544819979944,
+          "P_in_buckle_N": 828005.7079812193,
+          "amplitude_at_min_m": 1.013544808962535,
           "derived_minus_published_percent": -0.006498493076993511,
-          "moment_at_min_Nm": 299528.5207260714
+          "moment_at_min_Nm": 299528.5190981077
         },
         "2": {
-          "L_at_min_m": 39.35856558982388,
+          "L_at_min_m": 39.358565392060754,
           "P0_min_N": 1241370.8004136393,
-          "P0_min_with_derived_constants_N": 1241374.806605842,
-          "P_in_buckle_N": 808101.6770445135,
-          "amplitude_at_min_m": 0.5844004382669816,
-          "derived_minus_published_percent": 0.00032272325088884824,
-          "moment_at_min_Nm": 235268.36167399978
+          "P0_min_with_derived_constants_N": 1241374.8066058417,
+          "P_in_buckle_N": 808101.6851653744,
+          "amplitude_at_min_m": 0.5844004265213445,
+          "derived_minus_published_percent": 0.00032272325087009235,
+          "moment_at_min_Nm": 235268.3593097161
         },
         "3": {
-          "L_at_min_m": 36.75317948305138,
-          "P0_min_N": 1222712.8542328626,
+          "L_at_min_m": 36.753179206588584,
+          "P0_min_N": 1222712.8542328624,
           "P0_min_with_derived_constants_N": 1223117.8576999349,
-          "P_in_buckle_N": 799538.919081928,
-          "amplitude_at_min_m": 0.828954457728452,
-          "derived_minus_published_percent": 0.03312335072541367,
-          "moment_at_min_Nm": 270392.779692786
+          "P_in_buckle_N": 799538.9311104259,
+          "amplitude_at_min_m": 0.8289544327863849,
+          "derived_minus_published_percent": 0.03312335072543272,
+          "moment_at_min_Nm": 270392.77562491776
         },
         "4": {
-          "L_at_min_m": 33.39583401701586,
-          "P0_min_N": 1222432.623837625,
-          "P0_min_with_derived_constants_N": 1221359.6038628248,
-          "P_in_buckle_N": 801769.1035883137,
-          "amplitude_at_min_m": 0.5733069008492415,
-          "derived_minus_published_percent": -0.08777743279065074,
-          "moment_at_min_Nm": 230877.6253811168
+          "L_at_min_m": 33.395833995197336,
+          "P0_min_N": 1222432.6238376247,
+          "P0_min_with_derived_constants_N": 1221359.6038628246,
+          "P_in_buckle_N": 801769.1046359543,
+          "amplitude_at_min_m": 0.5733068993510056,
+          "derived_minus_published_percent": -0.08777743279065076,
+          "moment_at_min_Nm": 230877.62507943797
         },
         "inf": {
-          "L_at_min_m": 32.068610148391116,
-          "P0_min_N": 1623016.7362191186,
-          "P0_min_with_derived_constants_N": 1623016.5858490125,
-          "P_in_buckle_N": 1217262.5382281835,
-          "amplitude_at_min_m": 0.20715865158109767,
-          "derived_minus_published_percent": -9.264852465497624e-06,
-          "moment_at_min_Nm": 72724.63826715433
+          "L_at_min_m": 32.068609964818094,
+          "P0_min_N": 1623016.736219118,
+          "P0_min_with_derived_constants_N": 1623016.5858490122,
+          "P_in_buckle_N": 1217262.5521643385,
+          "amplitude_at_min_m": 0.2071586468376755,
+          "derived_minus_published_percent": -9.264852436806531e-06,
+          "moment_at_min_Nm": 72724.6374345469
         }
       },
       "mu_axial": 0.8,
       "mu_lateral": 1.0,
       "screening_result": "BUCKLE_CAN_BE_SUSTAINED",
       "with_derived_constants": {
-        "P0_min_governing_N": 1221359.6038628248,
-        "available_over_P0_min": 1.920091116021364,
+        "P0_min_governing_N": 1221359.6038628246,
+        "available_over_P0_min": 1.9200911160213645,
         "governing_mode": "4"
       }
     }

@@ -92,6 +92,18 @@ def restrained_force_N(mode, L_m: float, EI_Nm2: float, EA_N: float, w_N_per_m: 
     return P + k["k3"] * mu_axial * w_N_per_m * L_m * (root - 1.0)
 
 
+def restrained_force_slope(mode, L_m: float, EI_Nm2: float, EA_N: float, w_N_per_m: float, mu_axial: float,
+                           mu_lateral: float, constants=None) -> float:
+    """dP0/dL of restrained_force_N, analytic (numerics for locating the minimum, not transcription)."""
+    k = _k(mode, constants)
+    dP = -2.0 * k["k1"] * EI_Nm2 / L_m ** 3
+    if str(mode) == "inf":
+        return dP + 6.0 * k["k2"] * EA_N * (mu_lateral * w_N_per_m) ** 2 * L_m ** 5 / EI_Nm2 ** 2
+    B = k["k2"] * EA_N * mu_lateral ** 2 * w_N_per_m / (mu_axial * EI_Nm2 ** 2)
+    root = math.sqrt(1.0 + B * L_m ** 5)
+    return dP + k["k3"] * mu_axial * w_N_per_m * ((root - 1.0) + L_m * 5.0 * B * L_m ** 4 / (2.0 * root))
+
+
 def amplitude_m(mode, L_m: float, EI_Nm2: float, w_N_per_m: float, mu_lateral: float, constants=None) -> float:
     return _k(mode, constants)["k4"] * mu_lateral * w_N_per_m * L_m ** 4 / EI_Nm2
 
@@ -121,5 +133,20 @@ def minimum_restrained_force(mode, EI_Nm2, EA_N, w_N_per_m, mu_axial, mu_lateral
         else:
             a = c
         c, d = b - g * (b - a), a + g * (b - a)
+    # The location of a flat minimum is ill-conditioned when found from f alone (golden section
+    # fixes L only to ~1e-5 relative, which differs across platforms). Refine it as the root of
+    # the analytic slope dP0/dL, which is well conditioned, by bisection inside the bracket.
+    s = lambda L: restrained_force_slope(mode, L, EI_Nm2, EA_N, w_N_per_m, mu_axial, mu_lateral, constants)
+    a, b = grid[i - 1], grid[i + 1]
+    if not (s(a) < 0.0 < s(b)):
+        raise ValueError("P0(L) slope does not change sign across the grid bracket")
+    for _ in range(200):
+        m = 0.5 * (a + b)
+        if m in (a, b):
+            break
+        if s(m) < 0.0:
+            a = m
+        else:
+            b = m
     L = 0.5 * (a + b)
     return f(L), L

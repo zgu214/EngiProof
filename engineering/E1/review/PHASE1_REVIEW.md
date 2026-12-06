@@ -34,3 +34,20 @@ primary paper, and the decision is the owner's.
 - The infinite mode (needs the closure choice recorded in SOURCE.md).
 - DNV clause and edition confirmation (needs the owner's copies of the standards).
 - G3-G5.
+
+## Change made during the review: minimum location (6 December 2026)
+
+CI on macOS arm64 (Python 3.13, NumPy 2.5.5) and Linux Python 3.10 failed the sandboxed
+rerun. Two causes, both numerical, neither physical:
+
+1. `lame_minus_dnv_N` is round-off noise (the two G1 routes are identical), so its
+   regenerated value moves between 0 and about 2e-9 N across platforms. A path-scoped
+   recomputation tolerance (abs 1e-6 N) is declared for that field only in `case.json`.
+2. `minimum_restrained_force` located the minimum of P0(L) by golden section on P0 alone.
+   A flat minimum fixes L only loosely that way, so L_at_min and the values evaluated at it
+   (P in buckle, amplitude, moment) moved across platforms. The location is now refined as
+   the root of the analytic slope dP0/dL by bisection, which is well conditioned.
+   The frozen screening results were regenerated once for this: L_at_min, P_in_buckle,
+   amplitude and moment changed by at most 4e-8 relative; P0_min and every ratio changed by less
+   than 1e-15 relative, and every
+   governing mode and every screening result are unchanged.

@@ -24,7 +24,7 @@
       "BE/BE",
       "BE/UB"
     ],
-    "max_abs_change_of_P0_min_percent": 0.08984613512129966,
+    "max_abs_change_of_P0_min_percent": 0.08984613512131215,
     "note": "Published equations evaluated with the independently derived constants instead of the printed ones.",
     "screening_result_changes": []
   },
@@ -45,7 +45,7 @@
   "provenance_sha256_lf": {
     "engineering/E1/effective_force.py": "50ab82407ef64b9046dd57150d3823af72e01287aa03a337fff7666b82f1a7e0",
     "engineering/E1/hobbs_derivation.py": "00c4ffe71a113e689291fd94d03ce0bfe87a3c656fa7da26a9d0cb6f45981986",
-    "engineering/E1/hobbs_published.py": "1e9abd5ff66372c11102d6f9c3aa24dbd0d93e2f2a0aa3e8011e0cb3e6bcabc8",
+    "engineering/E1/hobbs_published.py": "5f8dfd017a4237128cf443ce0a8a685b1a1e6a06ab8d4587df27b07968809e67",
     "engineering/E1/reference_case.json": "0ce60f97a0cc80b62e1e99174cac5163853279c631dd87721f1df8dfe47d8b9a",
     "engineering/E1/run_case.py": "f8fc1bc7d55c8e9b785b75e4064bd8484445e9f8682f06034df71f9597c4179d"
   },
